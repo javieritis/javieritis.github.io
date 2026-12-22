@@ -32,14 +32,15 @@
         loaded = true;
         gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
         gtag("js", new Date());
-        gtag("config", id, { allow_google_signals: false, cookie_domain: "none", cookie_path: "/ledquiz/" });
+        gtag("config", id, { allow_google_signals: false });
         document.head.append(make("script", { async: true, src: "https://www.googletagmanager.com/gtag/js?id=" + id }));
     }
 
     function stop() {
         window["ga-disable-" + id] = true;
         for (const cookie of document.cookie.split("; ").map((it) => it.split("=")[0]).filter((it) => it.startsWith("_ga"))) {
-            document.cookie = cookie + "=; path=/ledquiz/; max-age=0";
+            // Google chooses where they live; a cookie only goes away if its place is named.
+            for (const place of ["", "; domain=" + location.hostname]) document.cookie = cookie + "=; path=/; max-age=0" + place;
         }
     }
 
