@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#000000">
+    <title>LEDquiz</title>
+    <!-- Search engines get the presentation pages (webApp/site): here there is only a canvas. -->
+    <meta name="robots" content="noindex">
+    <meta name="apple-itunes-app" content="app-id=6845463359">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="apple-touch-icon" href="icon.png">
+    <link rel="stylesheet" href="app-bar.css">
+    <style>
+        html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+        #game { position: fixed; inset: 0; }
+        /* The game is a download of a few MB: two tail lights breathe until it is ready. They cover
+           the canvas, which is white until the game draws on it. */
+        #loading { position: fixed; inset: 0; z-index: 1; background: #000; display: flex; align-items: center; justify-content: center; gap: 96px; }
+        #loading i { width: 44px; height: 12px; border-radius: 6px; background: #eb2d28; box-shadow: 0 0 24px 6px #eb2d2888; animation: breathe 1.6s ease-in-out infinite alternate; }
+        #loading p { margin: 0 24px; max-width: 420px; color: #f5f5fa; font: 17px/1.5 system-ui, sans-serif; text-align: center; }
+        @keyframes breathe { from { opacity: .15; } to { opacity: 1; } }
+        .with-app-bar #game, .with-app-bar #loading { top: 64px; }
+    </style>
+</head>
+<body>
+    <div id="loading"><i></i><i></i></div>
+    <div id="game"></div>
+    <script src="game.js"></script>
+    <script src="app-bar.js"></script>
+    <script id="engine" src="ledquiz.js"></script>
+</body>
+</html>

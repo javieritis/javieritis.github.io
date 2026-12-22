@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://javieritis.github.io/ledquiz/sitemap.xml

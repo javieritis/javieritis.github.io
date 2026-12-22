@@ -1,0 +1,5717 @@
+{
+ "version": 1,
+ "stageWidth": 720,
+ "stageHeight": 510,
+ "brands": [
+  "Abarth",
+  "Alfa Romeo",
+  "Alpine",
+  "Aston Martin",
+  "Audi",
+  "BMW",
+  "BYD",
+  "Bentley",
+  "Bugatti",
+  "Cadillac",
+  "Chevrolet",
+  "Citroën",
+  "Cupra",
+  "Dacia",
+  "DeLorean",
+  "Dodge",
+  "Ferrari",
+  "Fiat",
+  "Ford",
+  "GMC",
+  "Honda",
+  "Hyundai",
+  "Jaguar",
+  "Jeep",
+  "Kia",
+  "Lamborghini",
+  "Lancia",
+  "Land Rover",
+  "Lexus",
+  "Lotus",
+  "Lucid",
+  "MG",
+  "Maserati",
+  "Mazda",
+  "McLaren",
+  "Mercedes-Benz",
+  "Mini",
+  "Mitsubishi",
+  "Nissan",
+  "Opel",
+  "Peugeot",
+  "Polestar",
+  "Porsche",
+  "Ram",
+  "Renault",
+  "Rivian",
+  "Rolls-Royce",
+  "Seat",
+  "Smart",
+  "Subaru",
+  "Suzuki",
+  "Tesla",
+  "Toyota",
+  "Volkswagen",
+  "Volvo",
+  "Škoda"
+ ],
+ "cars": [
+  {
+   "id": "volkswagen-golf-mk8",
+   "brand": "Volkswagen",
+   "model": "Golf",
+   "generation": "Mk8",
+   "yearFrom": 2019,
+   "yearTo": 2026,
+   "segment": "compact",
+   "decoyModels": [
+    "Polo",
+    "T-Roc",
+    "Passat",
+    "ID.3",
+    "Tiguan",
+    "Arteon"
+   ],
+   "rear": {
+    "car": "content/volkswagen-golf-mk8/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-golf-mk8/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2208,
+       "to": 0.3639
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "porsche-911-carrera-992",
+   "brand": "Porsche",
+   "model": "911 Carrera",
+   "generation": "992",
+   "yearFrom": 2019,
+   "yearTo": 2024,
+   "segment": "sports",
+   "decoyModels": [
+    "Taycan",
+    "Panamera",
+    "Macan",
+    "Cayenne"
+   ],
+   "rear": {
+    "car": "content/porsche-911-carrera-992/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/porsche-911-carrera-992/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.3611
+      }
+     }
+    ],
+    "credit": "Alexandre Prevot from Nancy, France · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mini-hatch-f56",
+   "brand": "Mini",
+   "model": "Hatch",
+   "generation": "F56",
+   "yearFrom": 2014,
+   "yearTo": 2024,
+   "segment": "city",
+   "decoyModels": [
+    "Countryman",
+    "Clubman",
+    "Paceman",
+    "Coupe"
+   ],
+   "rear": {
+    "car": "content/mini-hatch-f56/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mini-hatch-f56/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2889,
+       "to": 0.3639
+      }
+     }
+    ],
+    "credit": "Wikisympathisant · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "tesla-model-3-highland",
+   "brand": "Tesla",
+   "model": "Model 3",
+   "generation": "Highland",
+   "yearFrom": 2023,
+   "yearTo": 2026,
+   "segment": "sedan",
+   "decoyModels": [
+    "Model S",
+    "Model X",
+    "Cybertruck",
+    "Roadster"
+   ],
+   "rear": {
+    "car": "content/tesla-model-3-highland/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/tesla-model-3-highland/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2264,
+       "to": 0.3944
+      }
+     }
+    ],
+    "credit": "Kazyakuruma · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-a4-allroad-b9",
+   "brand": "Audi",
+   "model": "A4 allroad",
+   "generation": "B9",
+   "yearFrom": 2019,
+   "yearTo": 2024,
+   "segment": "estate",
+   "decoyModels": [
+    "A3",
+    "A6",
+    "Q5",
+    "A1",
+    "TT",
+    "Q3"
+   ],
+   "rear": {
+    "car": "content/audi-a4-allroad-b9/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-a4-allroad-b9/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1958,
+       "to": 0.3833
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-3-series-g20",
+   "brand": "BMW",
+   "model": "3 Series",
+   "generation": "G20",
+   "yearFrom": 2019,
+   "yearTo": 2026,
+   "segment": "sedan",
+   "decoyModels": [
+    "1 Series",
+    "5 Series",
+    "X1",
+    "X3",
+    "i4",
+    "Z4"
+   ],
+   "rear": {
+    "car": "content/bmw-3-series-g20/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-3-series-g20/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2139,
+       "to": 0.4111
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mercedes-a-class-w177",
+   "brand": "Mercedes-Benz",
+   "model": "A-Class",
+   "generation": "W177",
+   "yearFrom": 2018,
+   "yearTo": 2026,
+   "segment": "compact",
+   "decoyModels": [
+    "C-Class",
+    "E-Class",
+    "GLA",
+    "CLA",
+    "G-Class",
+    "EQA"
+   ],
+   "rear": {
+    "car": "content/mercedes-a-class-w177/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mercedes-a-class-w177/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1819,
+       "to": 0.4083
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "renault-clio-iv",
+   "brand": "Renault",
+   "model": "Clio",
+   "generation": "IV",
+   "yearFrom": 2012,
+   "yearTo": 2019,
+   "segment": "city",
+   "decoyModels": [
+    "Megane",
+    "Captur",
+    "Twingo",
+    "Zoe",
+    "Austral",
+    "Scenic"
+   ],
+   "rear": {
+    "car": "content/renault-clio-iv/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/renault-clio-iv/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2139,
+       "to": 0.3778
+      }
+     }
+    ],
+    "credit": "Mic from Reading - Berkshire, United Kingdom · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volvo-xc40",
+   "brand": "Volvo",
+   "model": "XC40",
+   "generation": "I",
+   "yearFrom": 2017,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "XC60",
+    "XC90",
+    "V60",
+    "S60",
+    "EX30",
+    "V40"
+   ],
+   "rear": {
+    "car": "content/volvo-xc40/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volvo-xc40/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2806,
+       "to": 0.3903
+      }
+     }
+    ],
+    "credit": "Damian B Oh · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "land-rover-defender-l663",
+   "brand": "Land Rover",
+   "model": "Defender",
+   "generation": "L663",
+   "yearFrom": 2020,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Discovery",
+    "Range Rover",
+    "Range Rover Evoque",
+    "Freelander",
+    "Range Rover Velar"
+   ],
+   "rear": {
+    "car": "content/land-rover-defender-l663/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/land-rover-defender-l663/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2014,
+       "to": 0.2861
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "dodge-challenger-lc",
+   "brand": "Dodge",
+   "model": "Challenger",
+   "generation": "LC",
+   "yearFrom": 2015,
+   "yearTo": 2023,
+   "segment": "coupe",
+   "decoyModels": [
+    "Charger",
+    "Viper",
+    "Durango",
+    "Dart"
+   ],
+   "rear": {
+    "car": "content/dodge-challenger-lc/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/dodge-challenger-lc/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1514,
+       "to": 0.4361
+      }
+     }
+    ],
+    "credit": "Zytonits · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-corolla-e210",
+   "brand": "Toyota",
+   "model": "Corolla",
+   "generation": "E210",
+   "yearFrom": 2018,
+   "yearTo": 2026,
+   "segment": "sedan",
+   "decoyModels": [
+    "Yaris",
+    "Camry",
+    "Prius",
+    "C-HR",
+    "RAV4",
+    "Supra"
+   ],
+   "rear": {
+    "car": "content/toyota-corolla-e210/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-corolla-e210/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2069,
+       "to": 0.3986
+      }
+     }
+    ],
+    "credit": "Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-mx-5-nd",
+   "brand": "Mazda",
+   "model": "MX-5",
+   "generation": "ND",
+   "yearFrom": 2015,
+   "yearTo": 2026,
+   "segment": "roadster",
+   "decoyModels": [
+    "Mazda3",
+    "CX-5",
+    "CX-30",
+    "RX-8",
+    "Mazda2"
+   ],
+   "rear": {
+    "car": "content/mazda-mx-5-nd/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-mx-5-nd/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2597,
+       "to": 0.3861
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "nissan-gt-r-r35",
+   "brand": "Nissan",
+   "model": "GT-R",
+   "generation": "R35",
+   "yearFrom": 2007,
+   "yearTo": 2025,
+   "segment": "sports",
+   "decoyModels": [
+    "370Z",
+    "Qashqai",
+    "Juke",
+    "Micra",
+    "Leaf",
+    "Z"
+   ],
+   "rear": {
+    "car": "content/nissan-gt-r-r35/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/nissan-gt-r-r35/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.225,
+       "to": 0.3875
+      }
+     }
+    ],
+    "credit": "Kazyakuruma · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "hyundai-ioniq-5",
+   "brand": "Hyundai",
+   "model": "Ioniq 5",
+   "generation": "NE",
+   "yearFrom": 2021,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Ioniq 6",
+    "Kona",
+    "Tucson",
+    "i30",
+    "i20",
+    "Santa Fe"
+   ],
+   "rear": {
+    "car": "content/hyundai-ioniq-5/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/hyundai-ioniq-5/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2097,
+       "to": 0.3597
+      }
+     }
+    ],
+    "credit": "Damian B Oh · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ford-mustang-s550",
+   "brand": "Ford",
+   "model": "Mustang",
+   "generation": "S550",
+   "yearFrom": 2015,
+   "yearTo": 2023,
+   "segment": "coupe",
+   "decoyModels": [
+    "Focus",
+    "Fiesta",
+    "GT",
+    "Puma",
+    "Explorer",
+    "Kuga"
+   ],
+   "rear": {
+    "car": "content/ford-mustang-s550/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ford-mustang-s550/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2639,
+       "to": 0.4042
+      }
+     }
+    ],
+    "credit": "qJake · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "honda-civic-xi",
+   "brand": "Honda",
+   "model": "Civic",
+   "generation": "XI",
+   "yearFrom": 2021,
+   "yearTo": 2026,
+   "segment": "compact",
+   "decoyModels": [
+    "Jazz",
+    "Accord",
+    "CR-V",
+    "HR-V",
+    "NSX",
+    "e"
+   ],
+   "rear": {
+    "car": "content/honda-civic-xi/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/honda-civic-xi/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.1431
+      }
+     },
+     {
+      "image": "content/honda-civic-xi/rear_l1.webp",
+      "start": 0.3,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.175,
+       "to": 0.4014
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "chevrolet-camaro-vi",
+   "brand": "Chevrolet",
+   "model": "Camaro",
+   "generation": "VI",
+   "yearFrom": 2016,
+   "yearTo": 2024,
+   "segment": "coupe",
+   "decoyModels": [
+    "Malibu",
+    "Tahoe",
+    "Blazer",
+    "Silverado",
+    "Impala"
+   ],
+   "rear": {
+    "car": "content/chevrolet-camaro-vi/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/chevrolet-camaro-vi/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1597,
+       "to": 0.4014
+      }
+     }
+    ],
+    "credit": "Syntaxlord · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-e-tron-gt",
+   "brand": "Audi",
+   "model": "e-tron GT",
+   "generation": "J1",
+   "yearFrom": 2021,
+   "yearTo": 2026,
+   "segment": "sports",
+   "decoyModels": [
+    "A3",
+    "A6",
+    "Q5",
+    "A1",
+    "TT",
+    "Q3"
+   ],
+   "rear": {
+    "car": "content/audi-e-tron-gt/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-e-tron-gt/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.2347
+      }
+     },
+     {
+      "image": "content/audi-e-tron-gt/rear_l1.webp",
+      "start": 0.3,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2458,
+       "to": 0.4125
+      }
+     }
+    ],
+    "credit": "Corqe · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-gr-supra-a90",
+   "brand": "Toyota",
+   "model": "GR Supra",
+   "generation": "A90",
+   "yearFrom": 2019,
+   "yearTo": 2026,
+   "segment": "sports",
+   "decoyModels": [
+    "Yaris",
+    "Camry",
+    "Prius",
+    "C-HR",
+    "RAV4",
+    "GT86"
+   ],
+   "rear": {
+    "car": "content/toyota-gr-supra-a90/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-gr-supra-a90/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1708,
+       "to": 0.3833
+      }
+     }
+    ],
+    "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-golf-vii",
+   "brand": "Volkswagen",
+   "model": "Golf",
+   "generation": "VII",
+   "yearFrom": 2012,
+   "yearTo": 2019,
+   "segment": "compact",
+   "decoyModels": [
+    "Polo",
+    "Passat",
+    "Tiguan",
+    "T-Roc",
+    "ID.3",
+    "Arteon",
+    "up!"
+   ],
+   "rear": {
+    "car": "content/volkswagen-golf-vii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-golf-vii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1972,
+       "to": 0.3653
+      }
+     }
+    ],
+    "credit": "Fiver, der Hellseher · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-beetle-a5",
+   "brand": "Volkswagen",
+   "model": "Beetle",
+   "generation": "A5",
+   "yearFrom": 2011,
+   "yearTo": 2019,
+   "segment": "compact",
+   "decoyModels": [
+    "Golf",
+    "Polo",
+    "Passat",
+    "Tiguan",
+    "T-Roc",
+    "ID.3",
+    "Arteon"
+   ],
+   "rear": {
+    "car": "content/volkswagen-beetle-a5/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-beetle-a5/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2486,
+       "to": 0.3958
+      }
+     }
+    ],
+    "credit": "I would appreciate being notified if you use my work outside · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-a1-gb",
+   "brand": "Audi",
+   "model": "A1",
+   "generation": "GB",
+   "yearFrom": 2018,
+   "yearTo": 2026,
+   "segment": "city",
+   "decoyModels": [
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "Q3",
+    "Q5",
+    "Q7"
+   ],
+   "rear": {
+    "car": "content/audi-a1-gb/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-a1-gb/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1986,
+       "to": 0.3736
+      }
+     }
+    ],
+    "credit": "Matti Blume · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-q5-fy",
+   "brand": "Audi",
+   "model": "Q5",
+   "generation": "FY",
+   "yearFrom": 2017,
+   "yearTo": 2024,
+   "segment": "suv",
+   "decoyModels": [
+    "A1",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "Q3",
+    "Q7"
+   ],
+   "rear": {
+    "car": "content/audi-q5-fy/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-q5-fy/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2111,
+       "to": 0.3944
+      }
+     }
+    ],
+    "credit": "Bindydad123 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-tt-8s",
+   "brand": "Audi",
+   "model": "TT",
+   "generation": "8S",
+   "yearFrom": 2014,
+   "yearTo": 2023,
+   "segment": "coupe",
+   "decoyModels": [
+    "A1",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "Q3",
+    "Q5"
+   ],
+   "rear": {
+    "car": "content/audi-tt-8s/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-tt-8s/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2222,
+       "to": 0.3944
+      }
+     }
+    ],
+    "credit": "Charles from Port Chester, New York · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-q8-4m",
+   "brand": "Audi",
+   "model": "Q8",
+   "generation": "4M",
+   "yearFrom": 2018,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "A1",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "Q3",
+    "Q5"
+   ],
+   "rear": {
+    "car": "content/audi-q8-4m/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-q8-4m/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.3972
+      }
+     },
+     {
+      "image": "content/audi-q8-4m/rear_l1.webp",
+      "start": 0.3,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2583,
+       "to": 0.4236
+      }
+     }
+    ],
+    "credit": "Vauxford · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-1-series-f20",
+   "brand": "BMW",
+   "model": "1 Series",
+   "generation": "F20",
+   "yearFrom": 2011,
+   "yearTo": 2019,
+   "segment": "compact",
+   "decoyModels": [
+    "2 Series",
+    "3 Series",
+    "5 Series",
+    "7 Series",
+    "X1",
+    "X3",
+    "X5"
+   ],
+   "rear": {
+    "car": "content/bmw-1-series-f20/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-1-series-f20/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2917,
+       "to": 0.3903
+      }
+     }
+    ],
+    "credit": "Overlaet · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-i8",
+   "brand": "BMW",
+   "model": "i8",
+   "generation": "I12",
+   "yearFrom": 2014,
+   "yearTo": 2020,
+   "segment": "sports",
+   "decoyModels": [
+    "1 Series",
+    "2 Series",
+    "3 Series",
+    "5 Series",
+    "7 Series",
+    "X1",
+    "X3"
+   ],
+   "rear": {
+    "car": "content/bmw-i8/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-i8/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2181,
+       "to": 0.3764
+      }
+     }
+    ],
+    "credit": "Ermell · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-x1-f48",
+   "brand": "BMW",
+   "model": "X1",
+   "generation": "F48",
+   "yearFrom": 2015,
+   "yearTo": 2022,
+   "segment": "suv",
+   "decoyModels": [
+    "1 Series",
+    "2 Series",
+    "3 Series",
+    "5 Series",
+    "7 Series",
+    "X3",
+    "X5"
+   ],
+   "rear": {
+    "car": "content/bmw-x1-f48/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-x1-f48/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2125,
+       "to": 0.4
+      }
+     }
+    ],
+    "credit": "Fiver, der Hellseher · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mercedes-e-class-w213",
+   "brand": "Mercedes-Benz",
+   "model": "E-Class",
+   "generation": "W213",
+   "yearFrom": 2016,
+   "yearTo": 2023,
+   "segment": "sedan",
+   "decoyModels": [
+    "A-Class",
+    "C-Class",
+    "S-Class",
+    "CLA",
+    "GLA",
+    "GLC",
+    "G-Class"
+   ],
+   "rear": {
+    "car": "content/mercedes-e-class-w213/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mercedes-e-class-w213/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2403,
+       "to": 0.4222
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mercedes-amg-gt-c190",
+   "brand": "Mercedes-Benz",
+   "model": "AMG GT",
+   "generation": "C190",
+   "yearFrom": 2014,
+   "yearTo": 2021,
+   "segment": "sports",
+   "decoyModels": [
+    "A-Class",
+    "C-Class",
+    "E-Class",
+    "S-Class",
+    "CLA",
+    "GLA",
+    "GLC"
+   ],
+   "rear": {
+    "car": "content/mercedes-amg-gt-c190/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mercedes-amg-gt-c190/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2431,
+       "to": 0.3681
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mercedes-cla-c118",
+   "brand": "Mercedes-Benz",
+   "model": "CLA",
+   "generation": "C118",
+   "yearFrom": 2019,
+   "yearTo": 2025,
+   "segment": "sedan",
+   "decoyModels": [
+    "A-Class",
+    "C-Class",
+    "E-Class",
+    "S-Class",
+    "GLA",
+    "GLC",
+    "G-Class"
+   ],
+   "rear": {
+    "car": "content/mercedes-cla-c118/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mercedes-cla-c118/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1653,
+       "to": 0.3778
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mercedes-sl-r231",
+   "brand": "Mercedes-Benz",
+   "model": "SL",
+   "generation": "R231",
+   "yearFrom": 2012,
+   "yearTo": 2020,
+   "segment": "sports",
+   "decoyModels": [
+    "A-Class",
+    "C-Class",
+    "E-Class",
+    "S-Class",
+    "CLA",
+    "GLA",
+    "GLC"
+   ],
+   "rear": {
+    "car": "content/mercedes-sl-r231/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mercedes-sl-r231/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2097,
+       "to": 0.4028
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "porsche-macan-95b",
+   "brand": "Porsche",
+   "model": "Macan",
+   "generation": "95B",
+   "yearFrom": 2018,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "911",
+    "718 Cayman",
+    "718 Boxster",
+    "Taycan",
+    "Panamera",
+    "Cayenne"
+   ],
+   "rear": {
+    "car": "content/porsche-macan-95b/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/porsche-macan-95b/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.3736
+      }
+     }
+    ],
+    "credit": "Matti Blume · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "skoda-fabia-iii",
+   "brand": "Škoda",
+   "model": "Fabia",
+   "generation": "III",
+   "yearFrom": 2014,
+   "yearTo": 2021,
+   "segment": "city",
+   "decoyModels": [
+    "Octavia",
+    "Superb",
+    "Kodiaq",
+    "Karoq",
+    "Scala"
+   ],
+   "rear": {
+    "car": "content/skoda-fabia-iii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/skoda-fabia-iii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2417,
+       "to": 0.3389
+      }
+     }
+    ],
+    "credit": "Kickaffe (Mario von Berg) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "skoda-kodiaq-i",
+   "brand": "Škoda",
+   "model": "Kodiaq",
+   "generation": "I",
+   "yearFrom": 2016,
+   "yearTo": 2024,
+   "segment": "suv",
+   "decoyModels": [
+    "Octavia",
+    "Fabia",
+    "Superb",
+    "Karoq",
+    "Scala"
+   ],
+   "rear": {
+    "car": "content/skoda-kodiaq-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/skoda-kodiaq-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2569,
+       "to": 0.3889
+      }
+     }
+    ],
+    "credit": "Renée Kools · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "renault-megane-iv",
+   "brand": "Renault",
+   "model": "Megane",
+   "generation": "IV",
+   "yearFrom": 2016,
+   "yearTo": 2024,
+   "segment": "compact",
+   "decoyModels": [
+    "Clio",
+    "Captur",
+    "Twingo",
+    "Zoe",
+    "Scenic",
+    "5 E-Tech",
+    "Arkana"
+   ],
+   "rear": {
+    "car": "content/renault-megane-iv/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/renault-megane-iv/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.075,
+       "to": 0.3903
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "renault-5-e-tech",
+   "brand": "Renault",
+   "model": "5 E-Tech",
+   "generation": "I",
+   "yearFrom": 2024,
+   "yearTo": 2026,
+   "segment": "city",
+   "decoyModels": [
+    "Clio",
+    "Megane",
+    "Captur",
+    "Twingo",
+    "Zoe",
+    "Scenic",
+    "Arkana"
+   ],
+   "rear": {
+    "car": "content/renault-5-e-tech/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/renault-5-e-tech/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3,
+       "to": 0.3681
+      }
+     }
+    ],
+    "credit": "Matti Blume · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "peugeot-3008-ii",
+   "brand": "Peugeot",
+   "model": "3008",
+   "generation": "II",
+   "yearFrom": 2016,
+   "yearTo": 2024,
+   "segment": "suv",
+   "decoyModels": [
+    "208",
+    "308",
+    "508",
+    "2008",
+    "Rifter"
+   ],
+   "rear": {
+    "car": "content/peugeot-3008-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/peugeot-3008-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.25,
+       "to": 0.3542
+      }
+     }
+    ],
+    "credit": "© M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-c4-cactus",
+   "brand": "Citroën",
+   "model": "C4 Cactus",
+   "generation": "I",
+   "yearFrom": 2014,
+   "yearTo": 2020,
+   "segment": "compact",
+   "decoyModels": [
+    "C3",
+    "C4",
+    "C5 Aircross",
+    "DS3",
+    "Berlingo"
+   ],
+   "rear": {
+    "car": "content/citroen-c4-cactus/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-c4-cactus/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3153,
+       "to": 0.4181
+      }
+     }
+    ],
+    "credit": "Norbert Aepli, Switzerland (User:Noebu) · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "fiat-panda-319",
+   "brand": "Fiat",
+   "model": "Panda",
+   "generation": "III",
+   "yearFrom": 2011,
+   "yearTo": 2026,
+   "segment": "city",
+   "decoyModels": [
+    "500",
+    "Punto",
+    "Tipo",
+    "500X"
+   ],
+   "rear": {
+    "car": "content/fiat-panda-319/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/fiat-panda-319/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2194,
+       "to": 0.2833
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "alfa-romeo-mito",
+   "brand": "Alfa Romeo",
+   "model": "MiTo",
+   "generation": "955",
+   "yearFrom": 2008,
+   "yearTo": 2018,
+   "segment": "city",
+   "decoyModels": [
+    "Giulia",
+    "Stelvio",
+    "Giulietta",
+    "4C",
+    "Tonale"
+   ],
+   "rear": {
+    "car": "content/alfa-romeo-mito/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/alfa-romeo-mito/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2764,
+       "to": 0.3556
+      }
+     }
+    ],
+    "credit": "Pava · Public domain · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volvo-v60-ii",
+   "brand": "Volvo",
+   "model": "V60",
+   "generation": "II",
+   "yearFrom": 2018,
+   "yearTo": 2026,
+   "segment": "wagon",
+   "decoyModels": [
+    "XC40",
+    "XC60",
+    "XC90",
+    "V40",
+    "S60",
+    "S90"
+   ],
+   "rear": {
+    "car": "content/volvo-v60-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volvo-v60-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1625,
+       "to": 0.4083
+      }
+     }
+    ],
+    "credit": "Matti Blume · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "jaguar-xe-x760",
+   "brand": "Jaguar",
+   "model": "XE",
+   "generation": "X760",
+   "yearFrom": 2015,
+   "yearTo": 2024,
+   "segment": "sedan",
+   "decoyModels": [
+    "XF",
+    "F-Type",
+    "F-Pace",
+    "E-Pace",
+    "I-Pace"
+   ],
+   "rear": {
+    "car": "content/jaguar-xe-x760/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/jaguar-xe-x760/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1569,
+       "to": 0.3889
+      }
+     }
+    ],
+    "credit": "Damian B Oh · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "jaguar-f-type-x152",
+   "brand": "Jaguar",
+   "model": "F-Type",
+   "generation": "X152",
+   "yearFrom": 2013,
+   "yearTo": 2024,
+   "segment": "sports",
+   "decoyModels": [
+    "XE",
+    "XF",
+    "F-Pace",
+    "E-Pace",
+    "I-Pace"
+   ],
+   "rear": {
+    "car": "content/jaguar-f-type-x152/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/jaguar-f-type-x152/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2417,
+       "to": 0.4194
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "polestar-2",
+   "brand": "Polestar",
+   "model": "2",
+   "generation": "I",
+   "yearFrom": 2020,
+   "yearTo": 2026,
+   "segment": "sedan",
+   "decoyModels": [
+    "1",
+    "3",
+    "4"
+   ],
+   "rear": {
+    "car": "content/polestar-2/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/polestar-2/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.2875
+      }
+     },
+     {
+      "image": "content/polestar-2/rear_l1.webp",
+      "start": 0.3,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1986,
+       "to": 0.3528
+      }
+     }
+    ],
+    "credit": "Michael Kramer · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bugatti-chiron",
+   "brand": "Bugatti",
+   "model": "Chiron",
+   "generation": "I",
+   "yearFrom": 2016,
+   "yearTo": 2024,
+   "segment": "sports",
+   "decoyModels": [
+    "Veyron",
+    "Divo"
+   ],
+   "rear": {
+    "car": "content/bugatti-chiron/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bugatti-chiron/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.3278
+      }
+     },
+     {
+      "image": "content/bugatti-chiron/rear_l1.webp",
+      "start": 0.3,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2236,
+       "to": 0.3847
+      }
+     }
+    ],
+    "credit": "Ank Kumar · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ford-explorer-vi",
+   "brand": "Ford",
+   "model": "Explorer",
+   "generation": "VI",
+   "yearFrom": 2019,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Mustang",
+    "Focus",
+    "Fiesta",
+    "Puma",
+    "Kuga",
+    "F-150",
+    "GT"
+   ],
+   "rear": {
+    "car": "content/ford-explorer-vi/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ford-explorer-vi/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2708,
+       "to": 0.3417
+      }
+     }
+    ],
+    "credit": "Ghostofakina · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "chevrolet-bolt-ev",
+   "brand": "Chevrolet",
+   "model": "Bolt",
+   "generation": "I",
+   "yearFrom": 2016,
+   "yearTo": 2023,
+   "segment": "compact",
+   "decoyModels": [
+    "Camaro",
+    "Corvette",
+    "Silverado",
+    "Tahoe",
+    "Malibu",
+    "Blazer"
+   ],
+   "rear": {
+    "car": "content/chevrolet-bolt-ev/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/chevrolet-bolt-ev/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1722,
+       "to": 0.3514
+      }
+     }
+    ],
+    "credit": "Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "rivian-r1t",
+   "brand": "Rivian",
+   "model": "R1T",
+   "generation": "I",
+   "yearFrom": 2021,
+   "yearTo": 2026,
+   "segment": "pickup",
+   "decoyModels": [
+    "R1S"
+   ],
+   "rear": {
+    "car": "content/rivian-r1t/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/rivian-r1t/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.3583
+      }
+     },
+     {
+      "image": "content/rivian-r1t/rear_l1.webp",
+      "start": 0.3,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3681,
+       "to": 0.4125
+      }
+     }
+    ],
+    "credit": "Phillip Pessar · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "lucid-air",
+   "brand": "Lucid",
+   "model": "Air",
+   "generation": "I",
+   "yearFrom": 2021,
+   "yearTo": 2026,
+   "segment": "sedan",
+   "decoyModels": [
+    "Gravity"
+   ],
+   "rear": {
+    "car": "content/lucid-air/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/lucid-air/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.4306
+      }
+     }
+    ],
+    "credit": "Matti Blume · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-yaris-xp210",
+   "brand": "Toyota",
+   "model": "Yaris",
+   "generation": "XP210",
+   "yearFrom": 2020,
+   "yearTo": 2026,
+   "segment": "city",
+   "decoyModels": [
+    "Corolla",
+    "Prius",
+    "RAV4",
+    "C-HR",
+    "Camry",
+    "GR Supra",
+    "GT86"
+   ],
+   "rear": {
+    "car": "content/toyota-yaris-xp210/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-yaris-xp210/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3083,
+       "to": 0.3847
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-prius-xw50",
+   "brand": "Toyota",
+   "model": "Prius",
+   "generation": "XW50",
+   "yearFrom": 2015,
+   "yearTo": 2022,
+   "segment": "compact",
+   "decoyModels": [
+    "Corolla",
+    "Yaris",
+    "RAV4",
+    "C-HR",
+    "Camry",
+    "GR Supra",
+    "GT86"
+   ],
+   "rear": {
+    "car": "content/toyota-prius-xw50/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-prius-xw50/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3528,
+       "to": 0.4181
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-camry-xv70",
+   "brand": "Toyota",
+   "model": "Camry",
+   "generation": "XV70",
+   "yearFrom": 2017,
+   "yearTo": 2024,
+   "segment": "sedan",
+   "decoyModels": [
+    "Corolla",
+    "Yaris",
+    "Prius",
+    "RAV4",
+    "C-HR",
+    "GR Supra",
+    "GT86"
+   ],
+   "rear": {
+    "car": "content/toyota-camry-xv70/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-camry-xv70/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1958,
+       "to": 0.4194
+      }
+     }
+    ],
+    "credit": "Captainmorlypogi1959 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-gt86",
+   "brand": "Toyota",
+   "model": "GT86",
+   "generation": "ZN6",
+   "yearFrom": 2012,
+   "yearTo": 2021,
+   "segment": "sports",
+   "decoyModels": [
+    "Corolla",
+    "Yaris",
+    "Prius",
+    "RAV4",
+    "C-HR",
+    "Camry",
+    "GR Supra"
+   ],
+   "twinBrands": [
+    "Subaru"
+   ],
+   "rear": {
+    "car": "content/toyota-gt86/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-gt86/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3167,
+       "to": 0.3889
+      }
+     }
+    ],
+    "credit": "Andrew Basterfield · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "honda-cr-v-vi",
+   "brand": "Honda",
+   "model": "CR-V",
+   "generation": "VI",
+   "yearFrom": 2022,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Civic",
+    "Jazz",
+    "HR-V",
+    "Accord",
+    "NSX",
+    "e",
+    "S2000"
+   ],
+   "rear": {
+    "car": "content/honda-cr-v-vi/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/honda-cr-v-vi/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2139,
+       "to": 0.4056
+      }
+     }
+    ],
+    "credit": "Captainmorlypogi1959 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "honda-nsx-nc1",
+   "brand": "Honda",
+   "model": "NSX",
+   "generation": "NC1",
+   "yearFrom": 2016,
+   "yearTo": 2022,
+   "segment": "sports",
+   "decoyModels": [
+    "Civic",
+    "Jazz",
+    "CR-V",
+    "HR-V",
+    "Accord",
+    "e",
+    "S2000"
+   ],
+   "rear": {
+    "car": "content/honda-nsx-nc1/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/honda-nsx-nc1/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.2389
+      }
+     },
+     {
+      "image": "content/honda-nsx-nc1/rear_l1.webp",
+      "start": 0.3,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2333,
+       "to": 0.4097
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "nissan-z-rz34",
+   "brand": "Nissan",
+   "model": "Z",
+   "generation": "RZ34",
+   "yearFrom": 2022,
+   "yearTo": 2026,
+   "segment": "sports",
+   "decoyModels": [
+    "GT-R",
+    "Qashqai",
+    "Juke",
+    "Leaf",
+    "370Z",
+    "Micra",
+    "Skyline GT-R"
+   ],
+   "rear": {
+    "car": "content/nissan-z-rz34/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/nissan-z-rz34/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3264,
+       "to": 0.4264
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-3-bp",
+   "brand": "Mazda",
+   "model": "3",
+   "generation": "BP",
+   "yearFrom": 2019,
+   "yearTo": 2026,
+   "segment": "compact",
+   "decoyModels": [
+    "MX-5",
+    "2",
+    "6",
+    "CX-5",
+    "CX-30",
+    "RX-8",
+    "RX-7"
+   ],
+   "rear": {
+    "car": "content/mazda-3-bp/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-3-bp/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2222,
+       "to": 0.3486
+      }
+     }
+    ],
+    "credit": "WC-QHS · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-2-dj",
+   "brand": "Mazda",
+   "model": "2",
+   "generation": "DJ",
+   "yearFrom": 2014,
+   "yearTo": 2026,
+   "segment": "city",
+   "decoyModels": [
+    "MX-5",
+    "3",
+    "6",
+    "CX-5",
+    "CX-30",
+    "RX-8",
+    "RX-7"
+   ],
+   "rear": {
+    "car": "content/mazda-2-dj/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-2-dj/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1944,
+       "to": 0.3764
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-rx-8",
+   "brand": "Mazda",
+   "model": "RX-8",
+   "generation": "SE3P",
+   "yearFrom": 2003,
+   "yearTo": 2012,
+   "segment": "sports",
+   "decoyModels": [
+    "MX-5",
+    "3",
+    "2",
+    "6",
+    "CX-5",
+    "CX-30",
+    "RX-7"
+   ],
+   "rear": {
+    "car": "content/mazda-rx-8/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-rx-8/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2153,
+       "to": 0.275
+      }
+     }
+    ],
+    "credit": "BrokenSphere · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "subaru-wrx-va",
+   "brand": "Subaru",
+   "model": "WRX",
+   "generation": "VA",
+   "yearFrom": 2014,
+   "yearTo": 2021,
+   "segment": "sedan",
+   "decoyModels": [
+    "WRX STI",
+    "BRZ",
+    "Forester",
+    "Outback",
+    "Impreza"
+   ],
+   "rear": {
+    "car": "content/subaru-wrx-va/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/subaru-wrx-va/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2861,
+       "to": 0.3958
+      }
+     }
+    ],
+    "credit": "Antoineets · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "subaru-brz-zc6",
+   "brand": "Subaru",
+   "model": "BRZ",
+   "generation": "ZC6",
+   "yearFrom": 2012,
+   "yearTo": 2020,
+   "segment": "sports",
+   "decoyModels": [
+    "WRX STI",
+    "Forester",
+    "Outback",
+    "Impreza"
+   ],
+   "twinBrands": [
+    "Toyota"
+   ],
+   "rear": {
+    "car": "content/subaru-brz-zc6/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/subaru-brz-zc6/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3167,
+       "to": 0.3819
+      }
+     }
+    ],
+    "credit": "The359 · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mitsubishi-lancer-evo-x",
+   "brand": "Mitsubishi",
+   "model": "Lancer Evolution",
+   "generation": "X",
+   "yearFrom": 2007,
+   "yearTo": 2016,
+   "segment": "sedan",
+   "decoyModels": [
+    "Outlander",
+    "ASX",
+    "Eclipse"
+   ],
+   "rear": {
+    "car": "content/mitsubishi-lancer-evo-x/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mitsubishi-lancer-evo-x/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2708,
+       "to": 0.4125
+      }
+     }
+    ],
+    "credit": "qJake · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "suzuki-swift-a2l",
+   "brand": "Suzuki",
+   "model": "Swift",
+   "generation": "A2L",
+   "yearFrom": 2017,
+   "yearTo": 2023,
+   "segment": "city",
+   "decoyModels": [
+    "Jimny",
+    "Vitara",
+    "Ignis"
+   ],
+   "rear": {
+    "car": "content/suzuki-swift-a2l/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/suzuki-swift-a2l/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2417,
+       "to": 0.3556
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "lexus-rx-al20",
+   "brand": "Lexus",
+   "model": "RX",
+   "generation": "AL20",
+   "yearFrom": 2015,
+   "yearTo": 2022,
+   "segment": "suv",
+   "decoyModels": [
+    "IS",
+    "NX",
+    "LC",
+    "ES",
+    "UX"
+   ],
+   "rear": {
+    "car": "content/lexus-rx-al20/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/lexus-rx-al20/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2625,
+       "to": 0.4181
+      }
+     }
+    ],
+    "credit": "Tracey Adams from Atascadero, USA · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "lexus-lc-z100",
+   "brand": "Lexus",
+   "model": "LC",
+   "generation": "Z100",
+   "yearFrom": 2017,
+   "yearTo": 2026,
+   "segment": "sports",
+   "decoyModels": [
+    "IS",
+    "RX",
+    "NX",
+    "ES",
+    "UX"
+   ],
+   "rear": {
+    "car": "content/lexus-lc-z100/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/lexus-lc-z100/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2569,
+       "to": 0.4292
+      }
+     }
+    ],
+    "credit": "Charles from Port Chester, New York · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "hyundai-ioniq-6-pe",
+   "brand": "Hyundai",
+   "model": "Ioniq 6",
+   "generation": "CE restyling",
+   "yearFrom": 2025,
+   "yearTo": 2026,
+   "segment": "sedan",
+   "decoyModels": [
+    "Ioniq 5",
+    "i20",
+    "i30",
+    "Tucson",
+    "Kona",
+    "Santa Fe"
+   ],
+   "rear": {
+    "car": "content/hyundai-ioniq-6-pe/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/hyundai-ioniq-6-pe/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1403,
+       "to": 0.3819
+      }
+     }
+    ],
+    "credit": "Damian B Oh · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "delorean-dmc-12",
+   "brand": "DeLorean",
+   "model": "DMC-12",
+   "generation": "I",
+   "yearFrom": 1981,
+   "yearTo": 1983,
+   "segment": "sports",
+   "decoyModels": [],
+   "rear": {
+    "car": "content/delorean-dmc-12/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/delorean-dmc-12/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1694,
+       "to": 0.3417
+      }
+     }
+    ],
+    "credit": "Duke of W4 · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-2cv",
+   "brand": "Citroën",
+   "model": "2CV",
+   "generation": "I",
+   "yearFrom": 1948,
+   "yearTo": 1990,
+   "segment": "city",
+   "decoyModels": [
+    "C3",
+    "C4",
+    "C4 Cactus",
+    "C5 Aircross",
+    "DS3",
+    "Berlingo"
+   ],
+   "rear": {
+    "car": "content/citroen-2cv/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-2cv/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2139,
+       "to": 0.3083
+      }
+     }
+    ],
+    "credit": "2538O · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ferrari-f40",
+   "brand": "Ferrari",
+   "model": "F40",
+   "generation": "I",
+   "yearFrom": 1987,
+   "yearTo": 1992,
+   "segment": "sports",
+   "decoyModels": [
+    "458 Italia",
+    "488 GTB",
+    "F8 Tributo",
+    "Roma",
+    "812 Superfast",
+    "Portofino",
+    "Testarossa"
+   ],
+   "rear": {
+    "car": "content/ferrari-f40/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ferrari-f40/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2306,
+       "to": 0.3847
+      }
+     }
+    ],
+    "credit": "The original uploader was 98octane at English Wikipedia. · CC BY 2.5 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "jaguar-e-type-s3",
+   "brand": "Jaguar",
+   "model": "E-Type",
+   "generation": "Series 3",
+   "yearFrom": 1971,
+   "yearTo": 1974,
+   "segment": "roadster",
+   "decoyModels": [
+    "XE",
+    "XF",
+    "F-Type",
+    "F-Pace",
+    "E-Pace",
+    "I-Pace"
+   ],
+   "rear": {
+    "car": "content/jaguar-e-type-s3/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/jaguar-e-type-s3/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2778,
+       "to": 0.4083
+      }
+     }
+    ],
+    "credit": "Supermac1961 from CHAFFORD HUNDRED, England · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-t1",
+   "brand": "Volkswagen",
+   "model": "T1",
+   "generation": "Type 2",
+   "yearFrom": 1950,
+   "yearTo": 1967,
+   "segment": "van",
+   "decoyModels": [
+    "Golf",
+    "Polo",
+    "Passat",
+    "Tiguan",
+    "T-Roc",
+    "ID.3",
+    "Arteon"
+   ],
+   "rear": {
+    "car": "content/volkswagen-t1/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-t1/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2069,
+       "to": 0.2417
+      }
+     }
+    ],
+    "credit": "john.purvis · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "dodge-charger-ld",
+   "brand": "Dodge",
+   "model": "Charger",
+   "generation": "LD",
+   "yearFrom": 2011,
+   "yearTo": 2014,
+   "segment": "sedan",
+   "decoyModels": [
+    "Challenger",
+    "Durango",
+    "Viper",
+    "Journey"
+   ],
+   "rear": {
+    "car": "content/dodge-charger-ld/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/dodge-charger-ld/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.125,
+       "to": 0.4042
+      }
+     }
+    ],
+    "credit": "Fiver, der Hellseher · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-x5-f15",
+   "brand": "BMW",
+   "model": "X5",
+   "generation": "F15",
+   "yearFrom": 2013,
+   "yearTo": 2018,
+   "segment": "suv",
+   "decoyModels": [
+    "1 Series",
+    "2 Series",
+    "3 Series",
+    "5 Series",
+    "7 Series",
+    "X1",
+    "X3"
+   ],
+   "rear": {
+    "car": "content/bmw-x5-f15/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-x5-f15/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1694,
+       "to": 0.3375
+      }
+     }
+    ],
+    "credit": "Wikisympathisant · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-z4-e85",
+   "brand": "BMW",
+   "model": "Z4",
+   "generation": "E85",
+   "yearFrom": 2002,
+   "yearTo": 2008,
+   "segment": "roadster",
+   "decoyModels": [
+    "1 Series",
+    "2 Series",
+    "3 Series",
+    "5 Series",
+    "7 Series",
+    "X1",
+    "X3"
+   ],
+   "rear": {
+    "car": "content/bmw-z4-e85/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-z4-e85/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2097,
+       "to": 0.3556
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-r8-4s",
+   "brand": "Audi",
+   "model": "R8",
+   "generation": "4S",
+   "yearFrom": 2015,
+   "yearTo": 2024,
+   "segment": "sports",
+   "decoyModels": [
+    "A1",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "Q3",
+    "Q5"
+   ],
+   "rear": {
+    "car": "content/audi-r8-4s/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-r8-4s/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1667,
+       "to": 0.3972
+      }
+     }
+    ],
+    "credit": "KarleHorn · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-passat-b7",
+   "brand": "Volkswagen",
+   "model": "Passat",
+   "generation": "B7",
+   "yearFrom": 2010,
+   "yearTo": 2015,
+   "segment": "estate",
+   "decoyModels": [
+    "Golf",
+    "Polo",
+    "Tiguan",
+    "T-Roc",
+    "ID.3",
+    "Arteon",
+    "up!"
+   ],
+   "rear": {
+    "car": "content/volkswagen-passat-b7/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-passat-b7/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1611,
+       "to": 0.3375
+      }
+     }
+    ],
+    "credit": "M 93 · Attribution · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-touareg-7p",
+   "brand": "Volkswagen",
+   "model": "Touareg",
+   "generation": "II",
+   "yearFrom": 2010,
+   "yearTo": 2018,
+   "segment": "suv",
+   "decoyModels": [
+    "Golf",
+    "Polo",
+    "Passat",
+    "Tiguan",
+    "T-Roc",
+    "ID.3",
+    "Arteon"
+   ],
+   "rear": {
+    "car": "content/volkswagen-touareg-7p/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-touareg-7p/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1861,
+       "to": 0.3583
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "porsche-panamera-970",
+   "brand": "Porsche",
+   "model": "Panamera",
+   "generation": "970",
+   "yearFrom": 2009,
+   "yearTo": 2016,
+   "segment": "sedan",
+   "decoyModels": [
+    "911",
+    "718 Cayman",
+    "718 Boxster",
+    "Taycan",
+    "Macan",
+    "Cayenne"
+   ],
+   "rear": {
+    "car": "content/porsche-panamera-970/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/porsche-panamera-970/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2361,
+       "to": 0.3958
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "skoda-superb-ii",
+   "brand": "Škoda",
+   "model": "Superb",
+   "generation": "II",
+   "yearFrom": 2008,
+   "yearTo": 2015,
+   "segment": "sedan",
+   "decoyModels": [
+    "Octavia",
+    "Fabia",
+    "Kodiaq",
+    "Karoq",
+    "Scala"
+   ],
+   "rear": {
+    "car": "content/skoda-superb-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/skoda-superb-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2375,
+       "to": 0.4264
+      }
+     }
+    ],
+    "credit": "AK09 at de.wikipedia · Public domain · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "peugeot-208-i",
+   "brand": "Peugeot",
+   "model": "208",
+   "generation": "I",
+   "yearFrom": 2012,
+   "yearTo": 2019,
+   "segment": "city",
+   "decoyModels": [
+    "308",
+    "508",
+    "2008",
+    "3008",
+    "5008"
+   ],
+   "rear": {
+    "car": "content/peugeot-208-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/peugeot-208-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.25,
+       "to": 0.3347
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bentley-continental-gt-ii",
+   "brand": "Bentley",
+   "model": "Continental GT",
+   "generation": "II",
+   "yearFrom": 2011,
+   "yearTo": 2018,
+   "segment": "coupe",
+   "decoyModels": [
+    "Bentayga",
+    "Flying Spur",
+    "Mulsanne"
+   ],
+   "rear": {
+    "car": "content/bentley-continental-gt-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bentley-continental-gt-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2542,
+       "to": 0.4083
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-rav4-xa40",
+   "brand": "Toyota",
+   "model": "RAV4",
+   "generation": "XA40",
+   "yearFrom": 2013,
+   "yearTo": 2018,
+   "segment": "suv",
+   "decoyModels": [
+    "Corolla",
+    "Yaris",
+    "Prius",
+    "C-HR",
+    "Camry",
+    "GR Supra",
+    "GT86"
+   ],
+   "rear": {
+    "car": "content/toyota-rav4-xa40/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-rav4-xa40/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.15,
+       "to": 0.3472
+      }
+     }
+    ],
+    "credit": "Kickaffe (Mario von Berg) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "lexus-gs-l10",
+   "brand": "Lexus",
+   "model": "GS",
+   "generation": "L10",
+   "yearFrom": 2011,
+   "yearTo": 2020,
+   "segment": "sedan",
+   "decoyModels": [
+    "IS",
+    "RX",
+    "NX",
+    "LC",
+    "ES",
+    "UX"
+   ],
+   "rear": {
+    "car": "content/lexus-gs-l10/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/lexus-gs-l10/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.225,
+       "to": 0.3958
+      }
+     }
+    ],
+    "credit": "Kickaffe (Mario von Berg) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-c4-ii",
+   "brand": "Citroën",
+   "model": "C4",
+   "generation": "II",
+   "yearFrom": 2010,
+   "yearTo": 2018,
+   "segment": "compact",
+   "decoyModels": [
+    "C3",
+    "C4 Cactus",
+    "C5 Aircross",
+    "DS3",
+    "Berlingo"
+   ],
+   "rear": {
+    "car": "content/citroen-c4-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-c4-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1875,
+       "to": 0.3611
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "opel-adam",
+   "brand": "Opel",
+   "model": "Adam",
+   "generation": "I",
+   "yearFrom": 2012,
+   "yearTo": 2019,
+   "segment": "city",
+   "decoyModels": [
+    "Corsa",
+    "Astra",
+    "Mokka",
+    "Insignia",
+    "Crossland"
+   ],
+   "rear": {
+    "car": "content/opel-adam/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/opel-adam/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2639,
+       "to": 0.3569
+      }
+     }
+    ],
+    "credit": "KarleHorn · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "kia-rio-ub",
+   "brand": "Kia",
+   "model": "Rio",
+   "generation": "UB",
+   "yearFrom": 2011,
+   "yearTo": 2017,
+   "segment": "city",
+   "decoyModels": [
+    "Sportage",
+    "Ceed",
+    "Stinger",
+    "EV6",
+    "Picanto",
+    "Niro",
+    "Sorento"
+   ],
+   "rear": {
+    "car": "content/kia-rio-ub/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/kia-rio-ub/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1736,
+       "to": 0.3472
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "hyundai-i20-pb",
+   "brand": "Hyundai",
+   "model": "i20",
+   "generation": "PB",
+   "yearFrom": 2008,
+   "yearTo": 2014,
+   "segment": "city",
+   "decoyModels": [
+    "Ioniq 5",
+    "Ioniq 6",
+    "i30",
+    "Tucson",
+    "Kona",
+    "Santa Fe"
+   ],
+   "rear": {
+    "car": "content/hyundai-i20-pb/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/hyundai-i20-pb/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2403,
+       "to": 0.3431
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "lancia-ypsilon-846",
+   "brand": "Lancia",
+   "model": "Ypsilon",
+   "generation": "846",
+   "yearFrom": 2011,
+   "yearTo": 2024,
+   "segment": "city",
+   "decoyModels": [
+    "Delta",
+    "Musa",
+    "Thema",
+    "Stratos"
+   ],
+   "rear": {
+    "car": "content/lancia-ypsilon-846/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/lancia-ypsilon-846/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2694,
+       "to": 0.3125
+      }
+     }
+    ],
+    "credit": "M 93 · CC BY-SA 3.0 de · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-rav4-xa50",
+   "brand": "Toyota",
+   "model": "RAV4",
+   "generation": "XA50",
+   "yearFrom": 2018,
+   "yearTo": 2025,
+   "segment": "suv",
+   "decoyModels": [
+    "Corolla",
+    "Yaris",
+    "Prius",
+    "C-HR",
+    "Camry",
+    "GR Supra",
+    "GT86"
+   ],
+   "rear": {
+    "car": "content/toyota-rav4-xa50/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-rav4-xa50/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2222,
+       "to": 0.4417
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "subaru-wrx-vb",
+   "brand": "Subaru",
+   "model": "WRX",
+   "generation": "VB",
+   "yearFrom": 2021,
+   "yearTo": 2026,
+   "segment": "sedan",
+   "decoyModels": [
+    "WRX STI",
+    "BRZ",
+    "Forester",
+    "Outback",
+    "Impreza"
+   ],
+   "rear": {
+    "car": "content/subaru-wrx-vb/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/subaru-wrx-vb/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2528,
+       "to": 0.4083
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-c3-aircross",
+   "brand": "Citroën",
+   "model": "C3 Aircross",
+   "generation": "I",
+   "yearFrom": 2017,
+   "yearTo": 2024,
+   "segment": "suv",
+   "decoyModels": [
+    "C3",
+    "C4",
+    "C4 Cactus",
+    "C5 Aircross",
+    "DS3",
+    "Berlingo"
+   ],
+   "rear": {
+    "car": "content/citroen-c3-aircross/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-c3-aircross/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3222,
+       "to": 0.3806
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ford-c-max-ii",
+   "brand": "Ford",
+   "model": "C-Max",
+   "generation": "II",
+   "yearFrom": 2010,
+   "yearTo": 2019,
+   "segment": "compact",
+   "decoyModels": [
+    "Mustang",
+    "Focus",
+    "Fiesta",
+    "Puma",
+    "Kuga",
+    "Explorer",
+    "F-150"
+   ],
+   "rear": {
+    "car": "content/ford-c-max-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ford-c-max-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2472,
+       "to": 0.3778
+      }
+     }
+    ],
+    "credit": "Mariordo - Mario Roberto Durán Ortiz · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "fiat-tipo-356",
+   "brand": "Fiat",
+   "model": "Tipo",
+   "generation": "356",
+   "yearFrom": 2015,
+   "yearTo": 2026,
+   "segment": "compact",
+   "decoyModels": [
+    "500",
+    "Panda",
+    "Punto",
+    "500X"
+   ],
+   "rear": {
+    "car": "content/fiat-tipo-356/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/fiat-tipo-356/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1875,
+       "to": 0.3583
+      }
+     }
+    ],
+    "credit": "Radosław Botev · CC BY 3.0 pl · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "fiat-500l",
+   "brand": "Fiat",
+   "model": "500L",
+   "generation": "I",
+   "yearFrom": 2012,
+   "yearTo": 2022,
+   "segment": "compact",
+   "decoyModels": [
+    "500",
+    "Panda",
+    "Punto",
+    "Tipo",
+    "500X"
+   ],
+   "rear": {
+    "car": "content/fiat-500l/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/fiat-500l/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2389,
+       "to": 0.3264
+      }
+     }
+    ],
+    "credit": "Pava · CC BY-SA 3.0 it · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-golf-vi",
+   "brand": "Volkswagen",
+   "model": "Golf",
+   "generation": "VI",
+   "yearFrom": 2008,
+   "yearTo": 2013,
+   "segment": "compact",
+   "decoyModels": [
+    "Polo",
+    "Passat",
+    "Tiguan",
+    "T-Roc",
+    "ID.3",
+    "Arteon",
+    "up!"
+   ],
+   "rear": {
+    "car": "content/volkswagen-golf-vi/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-golf-vi/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1847,
+       "to": 0.3486
+      }
+     }
+    ],
+    "credit": "Peżot · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "seat-leon-1p",
+   "brand": "Seat",
+   "model": "Leon",
+   "generation": "II",
+   "yearFrom": 2005,
+   "yearTo": 2012,
+   "segment": "compact",
+   "decoyModels": [
+    "Ibiza",
+    "Ateca",
+    "Arona",
+    "Tarraco"
+   ],
+   "rear": {
+    "car": "content/seat-leon-1p/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/seat-leon-1p/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1417,
+       "to": 0.3694
+      }
+     }
+    ],
+    "credit": "Thomas doerfer · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ford-fiesta-vi",
+   "brand": "Ford",
+   "model": "Fiesta",
+   "generation": "VI",
+   "yearFrom": 2008,
+   "yearTo": 2017,
+   "segment": "city",
+   "decoyModels": [
+    "Mustang",
+    "Focus",
+    "Puma",
+    "Kuga",
+    "Explorer",
+    "F-150",
+    "GT"
+   ],
+   "rear": {
+    "car": "content/ford-fiesta-vi/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ford-fiesta-vi/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2583,
+       "to": 0.3417
+      }
+     }
+    ],
+    "credit": "DieselFordMondeo · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "porsche-718-cayman-982",
+   "brand": "Porsche",
+   "model": "718 Cayman",
+   "generation": "982",
+   "yearFrom": 2016,
+   "yearTo": 2025,
+   "segment": "sports",
+   "decoyModels": [
+    "911 GT3",
+    "911 Carrera",
+    "Taycan",
+    "Panamera",
+    "Macan",
+    "Cayenne"
+   ],
+   "rear": {
+    "car": "content/porsche-718-cayman-982/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/porsche-718-cayman-982/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2681,
+       "to": 0.3792
+      }
+     }
+    ],
+    "credit": "多多123 · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "opel-astra-h",
+   "brand": "Opel",
+   "model": "Astra",
+   "generation": "H",
+   "yearFrom": 2004,
+   "yearTo": 2010,
+   "segment": "compact",
+   "decoyModels": [
+    "Corsa",
+    "Insignia",
+    "Zafira",
+    "Meriva",
+    "Vectra",
+    "Mokka"
+   ],
+   "rear": {
+    "car": "content/opel-astra-h/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/opel-astra-h/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2667,
+       "to": 0.3819
+      }
+     }
+    ],
+    "credit": "Nordenfan · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ford-focus-ii",
+   "brand": "Ford",
+   "model": "Focus",
+   "generation": "II",
+   "yearFrom": 2004,
+   "yearTo": 2011,
+   "segment": "compact",
+   "decoyModels": [
+    "Fiesta",
+    "Mondeo",
+    "C-Max",
+    "Kuga",
+    "Ka",
+    "Fusion"
+   ],
+   "rear": {
+    "car": "content/ford-focus-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ford-focus-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2514,
+       "to": 0.325
+      }
+     }
+    ],
+    "credit": "Markus Säynevirta · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "seat-ibiza-6j",
+   "brand": "Seat",
+   "model": "Ibiza",
+   "generation": "6J",
+   "yearFrom": 2008,
+   "yearTo": 2017,
+   "segment": "city",
+   "decoyModels": [
+    "Leon",
+    "Altea",
+    "Toledo",
+    "Cordoba",
+    "Arona",
+    "Ateca"
+   ],
+   "rear": {
+    "car": "content/seat-ibiza-6j/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/seat-ibiza-6j/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2667,
+       "to": 0.3889
+      }
+     }
+    ],
+    "credit": "Nacho from Oviedo, España · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "peugeot-207",
+   "brand": "Peugeot",
+   "model": "207",
+   "generation": "I",
+   "yearFrom": 2006,
+   "yearTo": 2014,
+   "segment": "city",
+   "decoyModels": [
+    "206",
+    "307",
+    "308",
+    "107",
+    "407",
+    "1007"
+   ],
+   "rear": {
+    "car": "content/peugeot-207/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/peugeot-207/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.275,
+       "to": 0.3653
+      }
+     }
+    ],
+    "credit": "Robin Corps from Crowthorne, England · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-c4-i",
+   "brand": "Citroën",
+   "model": "C4",
+   "generation": "I",
+   "yearFrom": 2004,
+   "yearTo": 2010,
+   "segment": "compact",
+   "decoyModels": [
+    "C3",
+    "C5",
+    "Xsara",
+    "C2",
+    "Saxo",
+    "Xsara Picasso"
+   ],
+   "rear": {
+    "car": "content/citroen-c4-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-c4-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2667,
+       "to": 0.3569
+      }
+     }
+    ],
+    "credit": "Matěj Baťha · CC BY-SA 2.5 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "opel-corsa-d",
+   "brand": "Opel",
+   "model": "Corsa",
+   "generation": "D",
+   "yearFrom": 2006,
+   "yearTo": 2014,
+   "segment": "city",
+   "decoyModels": [
+    "Astra",
+    "Meriva",
+    "Zafira",
+    "Vectra",
+    "Agila",
+    "Tigra"
+   ],
+   "rear": {
+    "car": "content/opel-corsa-d/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/opel-corsa-d/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2056,
+       "to": 0.3139
+      }
+     }
+    ],
+    "credit": "Trop86 · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-polo-iv",
+   "brand": "Volkswagen",
+   "model": "Polo",
+   "generation": "IV",
+   "yearFrom": 2001,
+   "yearTo": 2009,
+   "segment": "city",
+   "decoyModels": [
+    "Golf",
+    "Passat",
+    "Lupo",
+    "Fox",
+    "Touran",
+    "Bora"
+   ],
+   "rear": {
+    "car": "content/volkswagen-polo-iv/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-polo-iv/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2125,
+       "to": 0.3306
+      }
+     }
+    ],
+    "credit": "Rudolf Stricker · Public domain · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "dacia-sandero-i",
+   "brand": "Dacia",
+   "model": "Sandero",
+   "generation": "I",
+   "yearFrom": 2008,
+   "yearTo": 2012,
+   "segment": "city",
+   "decoyModels": [
+    "Logan",
+    "Duster",
+    "Lodgy",
+    "Dokker",
+    "Spring",
+    "Jogger"
+   ],
+   "rear": {
+    "car": "content/dacia-sandero-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/dacia-sandero-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2833,
+       "to": 0.3681
+      }
+     }
+    ],
+    "credit": "Thomas doerfer · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-passat-b6",
+   "brand": "Volkswagen",
+   "model": "Passat",
+   "generation": "B6",
+   "yearFrom": 2005,
+   "yearTo": 2010,
+   "segment": "sedan",
+   "decoyModels": [
+    "Jetta",
+    "Golf",
+    "Polo",
+    "Bora",
+    "Phaeton",
+    "Touran"
+   ],
+   "rear": {
+    "car": "content/volkswagen-passat-b6/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-passat-b6/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1972,
+       "to": 0.4
+      }
+     }
+    ],
+    "credit": "Damian B Oh · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "fiat-grande-punto",
+   "brand": "Fiat",
+   "model": "Grande Punto",
+   "generation": "199",
+   "yearFrom": 2005,
+   "yearTo": 2012,
+   "segment": "city",
+   "decoyModels": [
+    "Bravo",
+    "Stilo",
+    "Idea",
+    "Doblò",
+    "Croma",
+    "Seicento"
+   ],
+   "rear": {
+    "car": "content/fiat-grande-punto/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/fiat-grande-punto/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2153,
+       "to": 0.2972
+      }
+     }
+    ],
+    "credit": "Stahlkocher · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "peugeot-308-i",
+   "brand": "Peugeot",
+   "model": "308",
+   "generation": "I",
+   "yearFrom": 2007,
+   "yearTo": 2013,
+   "segment": "compact",
+   "decoyModels": [
+    "307",
+    "206",
+    "407",
+    "107",
+    "1007",
+    "508"
+   ],
+   "rear": {
+    "car": "content/peugeot-308-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/peugeot-308-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2708,
+       "to": 0.3833
+      }
+     }
+    ],
+    "credit": "Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "opel-corsa-c",
+   "brand": "Opel",
+   "model": "Corsa",
+   "generation": "C",
+   "yearFrom": 2000,
+   "yearTo": 2006,
+   "segment": "city",
+   "decoyModels": [
+    "Astra",
+    "Meriva",
+    "Zafira",
+    "Vectra",
+    "Agila",
+    "Tigra"
+   ],
+   "rear": {
+    "car": "content/opel-corsa-c/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/opel-corsa-c/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2458,
+       "to": 0.3236
+      }
+     }
+    ],
+    "credit": "Bene Riobó · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-3-series-e90",
+   "brand": "BMW",
+   "model": "3 Series",
+   "generation": "E90",
+   "yearFrom": 2005,
+   "yearTo": 2011,
+   "segment": "sedan",
+   "decoyModels": [
+    "1 Series",
+    "5 Series",
+    "X1",
+    "X3",
+    "i4",
+    "Z4"
+   ],
+   "rear": {
+    "car": "content/bmw-3-series-e90/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-3-series-e90/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1986,
+       "to": 0.3944
+      }
+     }
+    ],
+    "credit": "Leland Graham · CC BY 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-cx-5-kf",
+   "brand": "Mazda",
+   "model": "CX-5",
+   "generation": "KF",
+   "yearFrom": 2017,
+   "yearTo": 2025,
+   "segment": "suv",
+   "decoyModels": [
+    "MX-5",
+    "2",
+    "3",
+    "6",
+    "RX-8",
+    "RX-7",
+    "CX-30"
+   ],
+   "rear": {
+    "car": "content/mazda-cx-5-kf/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-cx-5-kf/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2347,
+       "to": 0.3694
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-cx-30",
+   "brand": "Mazda",
+   "model": "CX-30",
+   "generation": "DM",
+   "yearFrom": 2019,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "MX-5",
+    "2",
+    "3",
+    "6",
+    "RX-8",
+    "RX-7",
+    "CX-5"
+   ],
+   "rear": {
+    "car": "content/mazda-cx-30/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-cx-30/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2042,
+       "to": 0.4014
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-cx-3",
+   "brand": "Mazda",
+   "model": "CX-3",
+   "generation": "DK",
+   "yearFrom": 2015,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "MX-5",
+    "2",
+    "3",
+    "6",
+    "RX-8",
+    "RX-7",
+    "CX-5",
+    "CX-30"
+   ],
+   "rear": {
+    "car": "content/mazda-cx-3/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-cx-3/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2292,
+       "to": 0.3681
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "nissan-skyline-gt-r-r34",
+   "brand": "Nissan",
+   "model": "Skyline GT-R",
+   "generation": "R34",
+   "yearFrom": 1999,
+   "yearTo": 2002,
+   "segment": "sports",
+   "decoyModels": [
+    "GT-R",
+    "350Z",
+    "370Z",
+    "Silvia",
+    "Qashqai",
+    "Micra"
+   ],
+   "rear": {
+    "car": "content/nissan-skyline-gt-r-r34/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/nissan-skyline-gt-r-r34/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2153,
+       "to": 0.3972
+      }
+     }
+    ],
+    "credit": "MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-c3-ii",
+   "brand": "Citroën",
+   "model": "C3",
+   "generation": "II",
+   "yearFrom": 2009,
+   "yearTo": 2016,
+   "segment": "city",
+   "decoyModels": [
+    "C4",
+    "C4 Cactus",
+    "C5 Aircross",
+    "DS3",
+    "Berlingo",
+    "C1"
+   ],
+   "rear": {
+    "car": "content/citroen-c3-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-c3-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2264,
+       "to": 0.3361
+      }
+     }
+    ],
+    "credit": "Clément Bucco-Lechat · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-ds-21",
+   "brand": "Citroën",
+   "model": "DS",
+   "generation": "21",
+   "yearFrom": 1965,
+   "yearTo": 1975,
+   "segment": "sedan",
+   "decoyModels": [
+    "2CV",
+    "SM",
+    "CX",
+    "GS",
+    "Ami",
+    "Traction Avant"
+   ],
+   "rear": {
+    "car": "content/citroen-ds-21/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-ds-21/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2264,
+       "to": 0.2736
+      }
+     }
+    ],
+    "credit": "Wikisympathisant · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "peugeot-508-i",
+   "brand": "Peugeot",
+   "model": "508",
+   "generation": "I",
+   "yearFrom": 2010,
+   "yearTo": 2018,
+   "segment": "sedan",
+   "decoyModels": [
+    "208",
+    "308",
+    "2008",
+    "3008",
+    "5008",
+    "407"
+   ],
+   "rear": {
+    "car": "content/peugeot-508-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/peugeot-508-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.275,
+       "to": 0.425
+      }
+     }
+    ],
+    "credit": "Dorieo · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "peugeot-3008-i",
+   "brand": "Peugeot",
+   "model": "3008",
+   "generation": "I",
+   "yearFrom": 2009,
+   "yearTo": 2016,
+   "segment": "suv",
+   "decoyModels": [
+    "208",
+    "308",
+    "508",
+    "2008",
+    "5008",
+    "207"
+   ],
+   "rear": {
+    "car": "content/peugeot-3008-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/peugeot-3008-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2806,
+       "to": 0.3931
+      }
+     }
+    ],
+    "credit": "Dorieo · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mini-hatch-r50",
+   "brand": "Mini",
+   "model": "Hatch",
+   "generation": "R50",
+   "yearFrom": 2001,
+   "yearTo": 2006,
+   "segment": "city",
+   "decoyModels": [
+    "Countryman",
+    "Clubman",
+    "Paceman",
+    "Coupe"
+   ],
+   "rear": {
+    "car": "content/mini-hatch-r50/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mini-hatch-r50/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3069,
+       "to": 0.3486
+      }
+     }
+    ],
+    "credit": "BrokenSphere · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mini-clubman-f54",
+   "brand": "Mini",
+   "model": "Clubman",
+   "generation": "F54",
+   "yearFrom": 2015,
+   "yearTo": 2024,
+   "segment": "estate",
+   "decoyModels": [
+    "Hatch",
+    "Countryman",
+    "Paceman",
+    "Coupe"
+   ],
+   "rear": {
+    "car": "content/mini-clubman-f54/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mini-clubman-f54/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2208,
+       "to": 0.4042
+      }
+     }
+    ],
+    "credit": "Jengtingchen · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "renault-captur-ii",
+   "brand": "Renault",
+   "model": "Captur",
+   "generation": "II",
+   "yearFrom": 2019,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Clio",
+    "Megane",
+    "Twingo",
+    "Zoe",
+    "Kadjar",
+    "Scenic"
+   ],
+   "rear": {
+    "car": "content/renault-captur-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/renault-captur-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2,
+       "to": 0.3917
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "renault-twingo-i",
+   "brand": "Renault",
+   "model": "Twingo",
+   "generation": "I",
+   "yearFrom": 1993,
+   "yearTo": 2007,
+   "segment": "city",
+   "decoyModels": [
+    "Clio",
+    "Megane",
+    "Scenic",
+    "Kangoo",
+    "Laguna",
+    "Modus"
+   ],
+   "rear": {
+    "car": "content/renault-twingo-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/renault-twingo-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2792,
+       "to": 0.3639
+      }
+     }
+    ],
+    "credit": "Abrimaal · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "fiat-500x",
+   "brand": "Fiat",
+   "model": "500X",
+   "generation": "I",
+   "yearFrom": 2014,
+   "yearTo": 2024,
+   "segment": "suv",
+   "decoyModels": [
+    "500",
+    "Panda",
+    "Tipo",
+    "500L",
+    "Punto",
+    "Doblò"
+   ],
+   "rear": {
+    "car": "content/fiat-500x/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/fiat-500x/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2722,
+       "to": 0.3458
+      }
+     }
+    ],
+    "credit": "Pava · CC BY-SA 3.0 it · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "fiat-panda-ii",
+   "brand": "Fiat",
+   "model": "Panda",
+   "generation": "II",
+   "yearFrom": 2003,
+   "yearTo": 2012,
+   "segment": "city",
+   "decoyModels": [
+    "Punto",
+    "500",
+    "Stilo",
+    "Bravo",
+    "Seicento",
+    "Idea"
+   ],
+   "rear": {
+    "car": "content/fiat-panda-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/fiat-panda-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2222,
+       "to": 0.3083
+      }
+     }
+    ],
+    "credit": "Janitors · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volkswagen-scirocco-iii",
+   "brand": "Volkswagen",
+   "model": "Scirocco",
+   "generation": "III",
+   "yearFrom": 2008,
+   "yearTo": 2017,
+   "segment": "coupe",
+   "decoyModels": [
+    "Golf",
+    "Polo",
+    "Passat",
+    "Beetle",
+    "Eos",
+    "Tiguan"
+   ],
+   "rear": {
+    "car": "content/volkswagen-scirocco-iii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volkswagen-scirocco-iii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2667,
+       "to": 0.4111
+      }
+     }
+    ],
+    "credit": "Thomas doerfer · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "skoda-yeti",
+   "brand": "Škoda",
+   "model": "Yeti",
+   "generation": "5L",
+   "yearFrom": 2009,
+   "yearTo": 2017,
+   "segment": "suv",
+   "decoyModels": [
+    "Fabia",
+    "Octavia",
+    "Superb",
+    "Roomster",
+    "Rapid",
+    "Kodiaq"
+   ],
+   "rear": {
+    "car": "content/skoda-yeti/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/skoda-yeti/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2792,
+       "to": 0.3583
+      }
+     }
+    ],
+    "credit": "NRMA Motoring and Services from Sydney, Australia · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "opel-astra-j",
+   "brand": "Opel",
+   "model": "Astra",
+   "generation": "J",
+   "yearFrom": 2009,
+   "yearTo": 2015,
+   "segment": "compact",
+   "decoyModels": [
+    "Corsa",
+    "Insignia",
+    "Meriva",
+    "Zafira",
+    "Mokka",
+    "Adam"
+   ],
+   "rear": {
+    "car": "content/opel-astra-j/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/opel-astra-j/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2042,
+       "to": 0.3736
+      }
+     }
+    ],
+    "credit": "Pemok · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ford-ka-i",
+   "brand": "Ford",
+   "model": "Ka",
+   "generation": "I",
+   "yearFrom": 1996,
+   "yearTo": 2008,
+   "segment": "city",
+   "decoyModels": [
+    "Fiesta",
+    "Focus",
+    "Mondeo",
+    "Puma",
+    "Fusion",
+    "Escort"
+   ],
+   "rear": {
+    "car": "content/ford-ka-i/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ford-ka-i/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2083,
+       "to": 0.3125
+      }
+     }
+    ],
+    "credit": "Hugh Lunnon from Brighton, UK · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-a6-c7",
+   "brand": "Audi",
+   "model": "A6",
+   "generation": "C7",
+   "yearFrom": 2011,
+   "yearTo": 2018,
+   "segment": "estate",
+   "decoyModels": [
+    "A3",
+    "A4",
+    "A5",
+    "A1",
+    "Q5",
+    "Q7"
+   ],
+   "rear": {
+    "car": "content/audi-a6-c7/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-a6-c7/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1708,
+       "to": 0.3944
+      }
+     }
+    ],
+    "credit": "Andrzej Otrębski · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-5-series-f10",
+   "brand": "BMW",
+   "model": "5 Series",
+   "generation": "F10",
+   "yearFrom": 2010,
+   "yearTo": 2017,
+   "segment": "sedan",
+   "decoyModels": [
+    "1 Series",
+    "3 Series",
+    "7 Series",
+    "X1",
+    "X3",
+    "Z4"
+   ],
+   "rear": {
+    "car": "content/bmw-5-series-f10/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-5-series-f10/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2208,
+       "to": 0.4347
+      }
+     }
+    ],
+    "credit": "Benny Hiltscher, http://www.BimmerToday.de · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mercedes-c-class-w205",
+   "brand": "Mercedes-Benz",
+   "model": "C-Class",
+   "generation": "W205",
+   "yearFrom": 2014,
+   "yearTo": 2021,
+   "segment": "sedan",
+   "decoyModels": [
+    "A-Class",
+    "E-Class",
+    "S-Class",
+    "CLA",
+    "GLA",
+    "GLC"
+   ],
+   "rear": {
+    "car": "content/mercedes-c-class-w205/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mercedes-c-class-w205/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3236,
+       "to": 0.425
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mercedes-glc-coupe-c254",
+   "brand": "Mercedes-Benz",
+   "model": "GLC Coupé",
+   "generation": "C254",
+   "yearFrom": 2023,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "A-Class",
+    "C-Class",
+    "E-Class",
+    "CLA",
+    "GLA",
+    "GLE"
+   ],
+   "rear": {
+    "car": "content/mercedes-glc-coupe-c254/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mercedes-glc-coupe-c254/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2028,
+       "to": 0.4222
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "smart-fortwo-451",
+   "brand": "Smart",
+   "model": "Fortwo",
+   "generation": "451",
+   "yearFrom": 2007,
+   "yearTo": 2014,
+   "segment": "city",
+   "decoyModels": [
+    "Forfour",
+    "Roadster",
+    "#1",
+    "#3"
+   ],
+   "rear": {
+    "car": "content/smart-fortwo-451/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/smart-fortwo-451/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2444,
+       "to": 0.3028
+      }
+     }
+    ],
+    "credit": "M 93 · Attribution · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "jeep-compass-mp",
+   "brand": "Jeep",
+   "model": "Compass",
+   "generation": "MP",
+   "yearFrom": 2017,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Renegade",
+    "Wrangler",
+    "Cherokee",
+    "Grand Cherokee",
+    "Avenger",
+    "Gladiator"
+   ],
+   "rear": {
+    "car": "content/jeep-compass-mp/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/jeep-compass-mp/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2931,
+       "to": 0.4
+      }
+     }
+    ],
+    "credit": "Fiver, der Hellseher · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "alfa-romeo-147",
+   "brand": "Alfa Romeo",
+   "model": "147",
+   "generation": "937",
+   "yearFrom": 2000,
+   "yearTo": 2010,
+   "segment": "compact",
+   "decoyModels": [
+    "MiTo",
+    "Giulietta",
+    "156",
+    "159",
+    "GT",
+    "Brera"
+   ],
+   "rear": {
+    "car": "content/alfa-romeo-147/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/alfa-romeo-147/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2375,
+       "to": 0.3861
+      }
+     }
+    ],
+    "credit": "Mark Brown · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "lamborghini-urus",
+   "brand": "Lamborghini",
+   "model": "Urus",
+   "generation": "I",
+   "yearFrom": 2018,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Huracán",
+    "Aventador",
+    "Gallardo",
+    "Revuelto",
+    "Murciélago"
+   ],
+   "rear": {
+    "car": "content/lamborghini-urus/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/lamborghini-urus/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1542,
+       "to": 0.3514
+      }
+     }
+    ],
+    "credit": "Alexander-93 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ferrari-458-italia",
+   "brand": "Ferrari",
+   "model": "458 Italia",
+   "generation": "I",
+   "yearFrom": 2009,
+   "yearTo": 2015,
+   "segment": "sports",
+   "decoyModels": [
+    "F40",
+    "488 GTB",
+    "F8 Tributo",
+    "Roma",
+    "812 Superfast",
+    "Portofino",
+    "Testarossa"
+   ],
+   "rear": {
+    "car": "content/ferrari-458-italia/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ferrari-458-italia/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3583,
+       "to": 0.4375
+      }
+     }
+    ],
+    "credit": "Powhusku · CC BY-SA 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "ferrari-testarossa",
+   "brand": "Ferrari",
+   "model": "Testarossa",
+   "generation": "I",
+   "yearFrom": 1984,
+   "yearTo": 1991,
+   "segment": "sports",
+   "decoyModels": [
+    "F40",
+    "458 Italia",
+    "488 GTB",
+    "F8 Tributo",
+    "Roma",
+    "812 Superfast",
+    "Portofino"
+   ],
+   "rear": {
+    "car": "content/ferrari-testarossa/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/ferrari-testarossa/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2556,
+       "to": 0.4111
+      }
+     }
+    ],
+    "credit": "Cjp24 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "maserati-ghibli-m157",
+   "brand": "Maserati",
+   "model": "Ghibli",
+   "generation": "M157",
+   "yearFrom": 2013,
+   "yearTo": 2023,
+   "segment": "sedan",
+   "decoyModels": [
+    "Quattroporte",
+    "Levante",
+    "GranTurismo",
+    "Grecale",
+    "MC20"
+   ],
+   "rear": {
+    "car": "content/maserati-ghibli-m157/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/maserati-ghibli-m157/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2111,
+       "to": 0.4028
+      }
+     }
+    ],
+    "credit": "Grand Parc - Bordeaux, France from France · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "lotus-elise-s2",
+   "brand": "Lotus",
+   "model": "Elise",
+   "generation": "S2",
+   "yearFrom": 2001,
+   "yearTo": 2011,
+   "segment": "roadster",
+   "decoyModels": [
+    "Exige",
+    "Evora",
+    "Emira",
+    "Esprit",
+    "Europa"
+   ],
+   "rear": {
+    "car": "content/lotus-elise-s2/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/lotus-elise-s2/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1583,
+       "to": 0.3375
+      }
+     }
+    ],
+    "credit": "Bobo Boom · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "alpine-a110",
+   "brand": "Alpine",
+   "model": "A110",
+   "generation": "II",
+   "yearFrom": 2017,
+   "yearTo": 2026,
+   "segment": "sports",
+   "decoyModels": [
+    "A290",
+    "A310",
+    "A610",
+    "GTA"
+   ],
+   "rear": {
+    "car": "content/alpine-a110/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/alpine-a110/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1722,
+       "to": 0.3556
+      }
+     }
+    ],
+    "credit": "Damian B Oh · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "fiat-500-nuova",
+   "brand": "Fiat",
+   "model": "500",
+   "generation": "Nuova",
+   "yearFrom": 1957,
+   "yearTo": 1975,
+   "segment": "city",
+   "decoyModels": [
+    "600",
+    "850",
+    "126",
+    "127",
+    "Panda",
+    "Uno"
+   ],
+   "rear": {
+    "car": "content/fiat-500-nuova/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/fiat-500-nuova/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1944,
+       "to": 0.2403
+      }
+     }
+    ],
+    "credit": "Marco Ober · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "renault-5-gt-turbo",
+   "brand": "Renault",
+   "model": "5 GT Turbo",
+   "generation": "Super 5",
+   "yearFrom": 1985,
+   "yearTo": 1991,
+   "segment": "city",
+   "decoyModels": [
+    "4",
+    "Clio",
+    "19",
+    "21",
+    "Twingo",
+    "Espace"
+   ],
+   "rear": {
+    "car": "content/renault-5-gt-turbo/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/renault-5-gt-turbo/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3458,
+       "to": 0.3986
+      }
+     }
+    ],
+    "credit": "Cjp24 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-m3-e30",
+   "brand": "BMW",
+   "model": "M3",
+   "generation": "E30",
+   "yearFrom": 1986,
+   "yearTo": 1991,
+   "segment": "sports",
+   "decoyModels": [
+    "3 Series",
+    "5 Series",
+    "Z3",
+    "M5",
+    "Z4",
+    "X5"
+   ],
+   "rear": {
+    "car": "content/bmw-m3-e30/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-m3-e30/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1792,
+       "to": 0.4361
+      }
+     }
+    ],
+    "credit": "Strubbl · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "toyota-supra-a80",
+   "brand": "Toyota",
+   "model": "Supra",
+   "generation": "A80",
+   "yearFrom": 1993,
+   "yearTo": 2002,
+   "segment": "sports",
+   "decoyModels": [
+    "Corolla",
+    "Yaris",
+    "Celica",
+    "MR2",
+    "Camry",
+    "GT86",
+    "Prius"
+   ],
+   "rear": {
+    "car": "content/toyota-supra-a80/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/toyota-supra-a80/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2222,
+       "to": 0.3917
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "audi-rs6-avant-c8",
+   "brand": "Audi",
+   "model": "RS 6 Avant",
+   "generation": "C8",
+   "yearFrom": 2019,
+   "yearTo": 2026,
+   "segment": "estate",
+   "decoyModels": [
+    "A3",
+    "A4",
+    "A1",
+    "Q5",
+    "TT",
+    "R8",
+    "Q8"
+   ],
+   "rear": {
+    "car": "content/audi-rs6-avant-c8/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/audi-rs6-avant-c8/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1931,
+       "to": 0.4069
+      }
+     }
+    ],
+    "credit": "Vauxford · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "bmw-m3-e46",
+   "brand": "BMW",
+   "model": "M3",
+   "generation": "E46",
+   "yearFrom": 2000,
+   "yearTo": 2006,
+   "segment": "sports",
+   "decoyModels": [
+    "3 Series",
+    "5 Series",
+    "Z3",
+    "M5",
+    "Z4",
+    "X5"
+   ],
+   "rear": {
+    "car": "content/bmw-m3-e46/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/bmw-m3-e46/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2486,
+       "to": 0.4083
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "honda-civic-type-r-fl5",
+   "brand": "Honda",
+   "model": "Civic Type R",
+   "generation": "FL5",
+   "yearFrom": 2022,
+   "yearTo": 2026,
+   "segment": "compact",
+   "decoyModels": [
+    "Jazz",
+    "HR-V",
+    "CR-V",
+    "Accord",
+    "NSX",
+    "e"
+   ],
+   "rear": {
+    "car": "content/honda-civic-type-r-fl5/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/honda-civic-type-r-fl5/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2,
+       "to": 0.4014
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "fiat-500e",
+   "brand": "Fiat",
+   "model": "500e",
+   "generation": "II",
+   "yearFrom": 2020,
+   "yearTo": 2026,
+   "segment": "city",
+   "decoyModels": [
+    "Panda",
+    "Tipo",
+    "500X",
+    "500L",
+    "Punto",
+    "600"
+   ],
+   "rear": {
+    "car": "content/fiat-500e/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/fiat-500e/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2708,
+       "to": 0.3458
+      }
+     }
+    ],
+    "credit": "Fiver, der Hellseher · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "byd-seal",
+   "brand": "BYD",
+   "model": "Seal",
+   "generation": "I",
+   "yearFrom": 2022,
+   "yearTo": 2026,
+   "segment": "sedan",
+   "decoyModels": [
+    "Dolphin",
+    "Atto 3",
+    "Han",
+    "Tang",
+    "Seal U",
+    "Sealion 7"
+   ],
+   "rear": {
+    "car": "content/byd-seal/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/byd-seal/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.4236
+      }
+     }
+    ],
+    "credit": "Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-c4-iii",
+   "brand": "Citroën",
+   "model": "C4",
+   "generation": "III",
+   "yearFrom": 2020,
+   "yearTo": 2026,
+   "segment": "compact",
+   "decoyModels": [
+    "C3",
+    "C4 Cactus",
+    "C5 Aircross",
+    "DS3",
+    "Berlingo",
+    "C5 X"
+   ],
+   "rear": {
+    "car": "content/citroen-c4-iii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-c4-iii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2042,
+       "to": 0.3389
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "citroen-c2",
+   "brand": "Citroën",
+   "model": "C2",
+   "generation": "I",
+   "yearFrom": 2003,
+   "yearTo": 2009,
+   "segment": "city",
+   "decoyModels": [
+    "C3",
+    "C4",
+    "C1",
+    "Saxo",
+    "Xsara",
+    "DS3"
+   ],
+   "rear": {
+    "car": "content/citroen-c2/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/citroen-c2/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2778,
+       "to": 0.3722
+      }
+     }
+    ],
+    "credit": "Cark-in-Cartmel · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "peugeot-5008-ii",
+   "brand": "Peugeot",
+   "model": "5008",
+   "generation": "II",
+   "yearFrom": 2017,
+   "yearTo": 2024,
+   "segment": "suv",
+   "decoyModels": [
+    "208",
+    "308",
+    "508",
+    "2008",
+    "Rifter",
+    "Traveller"
+   ],
+   "rear": {
+    "car": "content/peugeot-5008-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/peugeot-5008-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2389,
+       "to": 0.3847
+      }
+     }
+    ],
+    "credit": "Bindydad123 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mini-cooper-j01",
+   "brand": "Mini",
+   "model": "Cooper",
+   "generation": "J01",
+   "yearFrom": 2024,
+   "yearTo": 2026,
+   "segment": "city",
+   "decoyModels": [
+    "Countryman",
+    "Clubman",
+    "Paceman",
+    "Coupe"
+   ],
+   "rear": {
+    "car": "content/mini-cooper-j01/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mini-cooper-j01/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.3111,
+       "to": 0.3833
+      }
+     }
+    ],
+    "credit": "Damian B Oh · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "nissan-silvia-s15",
+   "brand": "Nissan",
+   "model": "Silvia",
+   "generation": "S15",
+   "yearFrom": 1999,
+   "yearTo": 2002,
+   "segment": "sports",
+   "decoyModels": [
+    "GT-R",
+    "Skyline GT-R",
+    "350Z",
+    "370Z",
+    "Micra",
+    "Primera"
+   ],
+   "rear": {
+    "car": "content/nissan-silvia-s15/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/nissan-silvia-s15/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2833,
+       "to": 0.4278
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "nissan-ariya",
+   "brand": "Nissan",
+   "model": "Ariya",
+   "generation": "FE0",
+   "yearFrom": 2022,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Qashqai",
+    "Juke",
+    "Leaf",
+    "Micra",
+    "X-Trail",
+    "GT-R"
+   ],
+   "rear": {
+    "car": "content/nissan-ariya/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/nissan-ariya/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.45,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.0,
+       "to": 0.3583
+      }
+     }
+    ],
+    "credit": "Kazyakuruma · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-6-gh",
+   "brand": "Mazda",
+   "model": "6",
+   "generation": "GH",
+   "yearFrom": 2007,
+   "yearTo": 2012,
+   "segment": "sedan",
+   "decoyModels": [
+    "MX-5",
+    "2",
+    "3",
+    "CX-5",
+    "CX-30",
+    "RX-8",
+    "RX-7"
+   ],
+   "rear": {
+    "car": "content/mazda-6-gh/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-6-gh/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2556,
+       "to": 0.4278
+      }
+     }
+    ],
+    "credit": "Overlaet · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "mazda-cx-60",
+   "brand": "Mazda",
+   "model": "CX-60",
+   "generation": "KH",
+   "yearFrom": 2022,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "MX-5",
+    "2",
+    "3",
+    "6",
+    "RX-8",
+    "RX-7",
+    "CX-5",
+    "CX-30"
+   ],
+   "rear": {
+    "car": "content/mazda-cx-60/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/mazda-cx-60/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1403,
+       "to": 0.3903
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "opel-mokka-b",
+   "brand": "Opel",
+   "model": "Mokka",
+   "generation": "B",
+   "yearFrom": 2020,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "Corsa",
+    "Astra",
+    "Crossland",
+    "Grandland",
+    "Adam",
+    "Insignia"
+   ],
+   "rear": {
+    "car": "content/opel-mokka-b/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/opel-mokka-b/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2181,
+       "to": 0.4014
+      }
+     }
+    ],
+    "credit": "Fiver, der Hellseher · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "volvo-xc60-ii",
+   "brand": "Volvo",
+   "model": "XC60",
+   "generation": "II",
+   "yearFrom": 2017,
+   "yearTo": 2026,
+   "segment": "suv",
+   "decoyModels": [
+    "V40",
+    "S60",
+    "C30",
+    "V60",
+    "S90",
+    "EX30"
+   ],
+   "rear": {
+    "car": "content/volvo-xc60-ii/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/volvo-xc60-ii/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1806,
+       "to": 0.3625
+      }
+     }
+    ],
+    "credit": "Herranderssvensson · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "alfa-romeo-giulietta-940",
+   "brand": "Alfa Romeo",
+   "model": "Giulietta",
+   "generation": "940",
+   "yearFrom": 2010,
+   "yearTo": 2020,
+   "segment": "compact",
+   "decoyModels": [
+    "MiTo",
+    "147",
+    "Giulia",
+    "159",
+    "Stelvio",
+    "Tonale"
+   ],
+   "rear": {
+    "car": "content/alfa-romeo-giulietta-940/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/alfa-romeo-giulietta-940/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.1444,
+       "to": 0.3653
+      }
+     }
+    ],
+    "credit": "M 93 · Attribution · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "abarth-595",
+   "brand": "Abarth",
+   "model": "595",
+   "generation": "312",
+   "yearFrom": 2012,
+   "yearTo": 2024,
+   "segment": "city",
+   "decoyModels": [
+    "124 Spider",
+    "Punto Evo",
+    "Grande Punto",
+    "600e"
+   ],
+   "twinBrands": [
+    "Fiat"
+   ],
+   "rear": {
+    "car": "content/abarth-595/rear_car.webp",
+    "revealDim": 0.75,
+    "layers": [
+     {
+      "image": "content/abarth-595/rear_l0.webp",
+      "start": 0.0,
+      "duration": 0.75,
+      "wipe": {
+       "cx": 0.5,
+       "from": 0.2833,
+       "to": 0.3361
+      }
+     }
+    ],
+    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  }
+ ]
+}

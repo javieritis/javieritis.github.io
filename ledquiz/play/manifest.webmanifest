@@ -1,0 +1,18 @@
+{
+  "name": "LEDquiz",
+  "short_name": "LEDquiz",
+  "start_url": "./",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "prefer_related_applications": true,
+  "related_applications": [
+    { "platform": "play", "id": "com.javieritis.ledquiz" },
+    { "platform": "itunes", "url": "https://apps.apple.com/app/id6845463359" }
+  ]
+}
