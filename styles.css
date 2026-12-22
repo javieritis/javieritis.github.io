@@ -55,6 +55,9 @@ header h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 800; }
 .catastro { --color: #ffd65c; --sobre: #2b2000; }
 .ledquiz  { --color: #160b0c; --sobre: #fff; }
 .imei     { --color: #cfe2ff; --sobre: #0c2a55; }
+.kitchencaos { --color: #ffb02e; --sobre: #2a1f3d; }
+.kitchencaos .pronto { margin-top: 1.5rem; font-weight: 700; }
+.kitchencaos .dibujo { margin-top: 0; object-fit: cover; object-position: 84% 50%; }
 .ledquiz  { border: 1px solid #4a2a2c; }
 
 .ancha { grid-column: 1 / -1; flex-direction: row; align-items: stretch; }
