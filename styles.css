@@ -1,0 +1,75 @@
+:root { color-scheme: light dark; --fondo: #fff; --tinta: #151a19; --suave: #55605d; }
+@media (prefers-color-scheme: dark) {
+  :root { --fondo: #0d1110; --tinta: #eef3f1; --suave: #a7b4b0; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fondo); color: var(--tinta);
+  font: 1.125rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+h1, h2, p, ul { margin: 0; }
+h1, h2 { line-height: 1.1; text-wrap: balance; letter-spacing: -.025em; }
+ul { list-style: none; padding: 0; }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: .5rem; }
+
+.saltar { position: absolute; left: 1rem; top: -5rem; padding: .75rem 1rem; background: var(--tinta); color: var(--fondo); }
+.saltar:focus { top: 1rem; z-index: 1; }
+.pagina { max-width: 66rem; margin: 0 auto; padding: 0 1.25rem; }
+
+header { padding: 4rem 0 2.5rem; }
+header h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 800; }
+
+.apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.app {
+  display: flex; flex-direction: column; overflow: hidden; border-radius: 1.75rem;
+  background: var(--color); color: var(--sobre);
+}
+.datos { padding: 2rem 2rem 1.5rem; }
+.icono { display: block; width: 4.5rem; height: 4.5rem; border-radius: 1rem; background: #fff; }
+.app h1, .app h2 { margin-top: 1.25rem; font-size: 1.75rem; font-weight: 750; }
+.app p { margin-top: .5rem; max-width: 30rem; }
+.tiendas { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.tiendas a { display: block; height: 3.25rem; overflow: hidden; border-radius: .5rem; }
+.tiendas img { display: block; width: auto; height: 100%; }
+/* La insignia de Google trae margen transparente arriba y abajo: se recorta para igualarla a la de Apple */
+.tiendas .google img { height: 4.232rem; margin: -.491rem 0; }
+.tiendas .jugar {
+  display: inline-flex; align-items: center; gap: .5rem; padding: 0 1.25rem 0 1rem;
+  background: #ff5a4d; color: #160b0c; font-weight: 700; text-decoration: none;
+}
+.jugar svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
+.tiendas a:hover { opacity: .85; }
+.tiendas a:focus-visible { outline-color: var(--sobre); }
+.legal { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+.legal a {
+  display: inline-flex; align-items: center; min-height: 2.75rem; padding: .25rem 1.1rem;
+  border: 1.5px solid currentColor; border-radius: .5rem; font-size: 1rem; font-weight: 600; text-decoration: none;
+}
+.legal a:hover { background: var(--sobre); color: var(--color); }
+.legal a:focus-visible { outline-color: var(--sobre); }
+.dibujo { display: block; width: 100%; height: 7.5rem; margin-top: auto; }
+
+.laaps    { --color: #0b4f4a; --sobre: #fff; }
+.gpx      { --color: #b83a00; --sobre: #fff; }
+.catastro { --color: #ffd65c; --sobre: #2b2000; }
+.ledquiz  { --color: #160b0c; --sobre: #fff; }
+.imei     { --color: #cfe2ff; --sobre: #0c2a55; }
+.ledquiz  { border: 1px solid #4a2a2c; }
+
+.ancha { grid-column: 1 / -1; flex-direction: row; align-items: stretch; }
+.ancha .datos { flex: 1 1 55%; padding: 3rem; }
+.ancha h1, .ancha h2 { font-size: clamp(2rem, 5vw, 3rem); }
+.ancha .icono { width: 6rem; height: 6rem; border-radius: 1.35rem; }
+.ancha .dibujo { flex: 1 1 45%; min-width: 0; height: auto; min-height: 16rem; }
+
+footer { margin-top: 3rem; padding: 0 0 3rem; color: var(--suave); }
+footer a { display: inline-block; padding: .6rem 0; }
+
+@media (max-width: 46rem) {
+  header { padding: 2.5rem 0 2rem; }
+  .apps { grid-template-columns: minmax(0, 1fr); }
+  .ancha { flex-direction: column; }
+  .datos, .ancha .datos { flex: none; padding: 1.5rem 1.5rem 1.25rem; }
+  .ancha .dibujo { flex: none; height: 7.5rem; min-height: 0; }
+}
