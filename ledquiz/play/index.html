@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="measurement-id" content="G-61BWP4QKYX">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#000000">
     <title>LEDquiz</title>
@@ -13,9 +14,10 @@
     <link rel="icon" type="image/png" href="icon.png">
     <link rel="apple-touch-icon" href="icon.png">
     <link rel="stylesheet" href="app-bar.css">
+    <link rel="stylesheet" href="statistics.css">
     <style>
         html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
-        #game { position: fixed; inset: 0; }
+        #game { position: fixed; inset: 0 0 var(--notice, 0); }
         /* The game is a download of a few MB: two tail lights breathe until it is ready. They cover
            the canvas, which is white until the game draws on it. */
         #loading { position: fixed; inset: 0; z-index: 1; background: #000; display: flex; align-items: center; justify-content: center; gap: 96px; }
@@ -30,6 +32,7 @@
     <div id="game"></div>
     <script src="game.js"></script>
     <script src="app-bar.js"></script>
+    <script src="statistics.js"></script>
     <script id="engine" src="ledquiz.js"></script>
 </body>
 </html>

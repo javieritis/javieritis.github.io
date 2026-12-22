@@ -1,0 +1,5 @@
+#statistics-notice { box-sizing: border-box; position: fixed; inset: auto 0 0; z-index: 2; padding: 14px 16px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; background: #17171c; color: #f5f5fa; font: 14px/1.4 system-ui, sans-serif; }
+#statistics-notice p { flex: 1 1 260px; max-width: 560px; margin: 0; }
+#statistics-notice a { color: inherit; }
+#statistics-notice button { min-width: 88px; padding: 12px 20px; border: 1px solid #34343e; border-radius: 12px; background: #26262f; color: #f5f5fa; font: inherit; font-weight: 600; cursor: pointer; }
+#statistics-notice button:focus-visible { outline: 3px solid #eb2d28; outline-offset: 2px; }

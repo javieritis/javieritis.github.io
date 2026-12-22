@@ -2,7 +2,8 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; style-src 'self'; img-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="measurement-id" content="G-61BWP4QKYX">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
     <title>Quiz auto: indovina la marca dai fanali | LEDquiz</title>
@@ -30,6 +31,7 @@
     <link rel="icon" type="image/png" href="../play/icon.png">
     <link rel="apple-touch-icon" href="../play/icon.png">
     <link rel="stylesheet" href="../play/app-bar.css">
+    <link rel="stylesheet" href="../play/statistics.css">
     <link rel="stylesheet" href="../site.css">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"LEDquiz","url":"https://javieritis.github.io/ledquiz/it/","description":"Quiz di auto gratis: l'auto \u00e8 al buio e si vedono solo i fanali posteriori. Indovina la marca tra quattro. 165 auto di 48 marche, nel browser.","image":"https://javieritis.github.io/ledquiz/share.png","inLanguage":["en","es","fr","de","it","pt"],"genre":"Quiz","applicationCategory":"GameApplication","operatingSystem":"Web, iOS, Android","gamePlatform":["Web browser","iOS","Android"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"sameAs":["https://apps.apple.com/app/id6845463359","https://play.google.com/store/apps/details?id=com.javieritis.ledquiz"]}</script>
 </head>
@@ -106,9 +108,10 @@
         <a href="../pt/" hreflang="pt" lang="pt">Português</a>
     </nav>
     <p>LEDquiz è un gioco indipendente, senza legami con alcun costruttore di auto.</p>
-    <p><a href="https://javieritis.github.io/privacy_policy_ledquiz.html">Privacy</a> <a href="https://javieritis.github.io/terms_ledquiz.html">Termini d'uso</a></p>
+    <p><a href="https://javieritis.github.io/privacy_policy_ledquiz.html#it">Privacy</a> <a href="https://javieritis.github.io/terms_ledquiz.html#it">Termini d'uso</a> <button type="button" data-statistics hidden>Cookie</button></p>
 </footer>
 <script src="../site.js"></script>
 <script src="../play/app-bar.js"></script>
+<script src="../play/statistics.js"></script>
 </body>
 </html>
