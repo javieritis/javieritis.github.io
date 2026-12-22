@@ -26,6 +26,52 @@ function sayFailed() {
     text.textContent = failed[navigator.language.slice(0, 2)] || failed.en;
     loading.replaceChildren(text);
 }
+
+// The browser can take the graphics away from a page: a driver error, seen when Chrome has just been
+// opened on Android, or a page left in the background. The game cannot get them back and stays black,
+// so the page loads again, once it is looked at. The same if it is refused them, which can last for a
+// while after such an error. If that keeps happening, it says so.
+const RESTARTS = "ledquiz_restarts";
+function restart() {
+    if (document.hidden) {
+        document.addEventListener("visibilitychange", restart, { once: true });
+        return;
+    }
+    let recent = [];
+    try {
+        recent = JSON.parse(sessionStorage.getItem(RESTARTS) || "[]").filter((it) => Date.now() - it < 60000);
+        sessionStorage.setItem(RESTARTS, JSON.stringify([...recent, Date.now()]));
+    } catch {
+        recent = [0, 0, 0]; // Without a count it could load again for ever.
+    }
+    if (recent.length < 3) {
+        location.reload();
+        return;
+    }
+    if (!document.getElementById("loading")) {
+        const loading = document.createElement("div");
+        loading.id = "loading";
+        document.body.append(loading);
+    }
+    sayFailed();
+}
+const getContext = HTMLCanvasElement.prototype.getContext;
+const watched = new WeakSet();
+let refused = false;
+HTMLCanvasElement.prototype.getContext = function (...what) {
+    if (!watched.has(this)) {
+        watched.add(this);
+        // The engine also tries canvases that are never shown.
+        this.addEventListener("webglcontextlost", () => { if (this.isConnected) restart(); });
+    }
+    const context = getContext.apply(this, what);
+    if (!context && what[0] === "webgl2" && !refused) {
+        refused = true;
+        setTimeout(restart, 2000);
+    }
+    return context;
+};
+
 addEventListener("error", (event) => {
     // Also the script of the game not downloading, which does not bubble; other files may fail.
     if (event instanceof ErrorEvent || event.target.id === "engine") sayFailed();
