@@ -57,9 +57,11 @@ header h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 800; }
 .imei     { --color: #cfe2ff; --on-color: #0c2a55; }
 .kitchencaos { --color: #ffb02e; --on-color: #2a1f3d; }
 .dunkz    { --color: #ff7a1f; --on-color: #230b02; }
-.kitchencaos .soon, .dunkz .soon { margin-top: 1.5rem; font-weight: 700; }
-.kitchencaos .art, .dunkz .art { margin-top: 0; object-fit: cover; object-position: 84% 50%; }
+.manguerazo { --color: #ffab1f; --on-color: #1b2a52; }
+.kitchencaos .soon, .dunkz .soon, .manguerazo .soon { margin-top: 1.5rem; font-weight: 700; }
+.kitchencaos .art, .dunkz .art, .manguerazo .art { margin-top: 0; object-fit: cover; object-position: 84% 50%; }
 .dunkz .art { object-position: 50% 45%; }
+.manguerazo .art { object-position: 66% 50%; }
 .ledquiz  { border: 1px solid #4a2a2c; }
 
 .wide { grid-column: 1 / -1; flex-direction: row; align-items: stretch; }
