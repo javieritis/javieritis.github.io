@@ -87,8 +87,8 @@
       "duration": 0.75,
       "wipe": {
        "cx": 0.5,
-       "from": 0.2208,
-       "to": 0.3639
+       "from": 0.2222,
+       "to": 0.3597
       }
      }
     ],
@@ -319,8 +319,8 @@
       "duration": 0.75,
       "wipe": {
        "cx": 0.5,
-       "from": 0.2139,
-       "to": 0.3778
+       "from": 0.2056,
+       "to": 0.3792
       }
      }
     ],
@@ -519,8 +519,8 @@
       "duration": 0.75,
       "wipe": {
        "cx": 0.5,
-       "from": 0.225,
-       "to": 0.3875
+       "from": 0.2194,
+       "to": 0.3903
       }
      }
     ],
@@ -593,50 +593,6 @@
      }
     ],
     "credit": "qJake · CC BY-SA 2.0 · Wikimedia Commons"
-   }
-  },
-  {
-   "id": "honda-civic-xi",
-   "brand": "Honda",
-   "model": "Civic",
-   "generation": "XI",
-   "yearFrom": 2021,
-   "yearTo": 2026,
-   "segment": "compact",
-   "decoyModels": [
-    "Jazz",
-    "Accord",
-    "CR-V",
-    "HR-V",
-    "NSX",
-    "e"
-   ],
-   "rear": {
-    "car": "content/honda-civic-xi/rear_car.webp",
-    "revealDim": 0.75,
-    "layers": [
-     {
-      "image": "content/honda-civic-xi/rear_l0.webp",
-      "start": 0.0,
-      "duration": 0.45,
-      "wipe": {
-       "cx": 0.5,
-       "from": 0.0,
-       "to": 0.1431
-      }
-     },
-     {
-      "image": "content/honda-civic-xi/rear_l1.webp",
-      "start": 0.3,
-      "duration": 0.75,
-      "wipe": {
-       "cx": 0.5,
-       "from": 0.175,
-       "to": 0.4014
-      }
-     }
-    ],
-    "credit": "Tokumeigakarinoaoshima · CC BY-SA 4.0 · Wikimedia Commons"
    }
   },
   {
@@ -812,12 +768,12 @@
       "duration": 0.75,
       "wipe": {
        "cx": 0.5,
-       "from": 0.2486,
-       "to": 0.3958
+       "from": 0.2458,
+       "to": 0.3972
       }
      }
     ],
-    "credit": "I would appreciate being notified if you use my work outside · CC BY-SA 3.0 · Wikimedia Commons"
+    "credit": "Pavel Ševela · CC BY-SA 3.0 · Wikimedia Commons"
    }
   },
   {
@@ -891,12 +847,12 @@
    }
   },
   {
-   "id": "audi-tt-8s",
+   "id": "audi-tt-8j",
    "brand": "Audi",
    "model": "TT",
-   "generation": "8S",
-   "yearFrom": 2014,
-   "yearTo": 2023,
+   "generation": "8J",
+   "yearFrom": 2006,
+   "yearTo": 2014,
    "segment": "coupe",
    "decoyModels": [
     "A1",
@@ -908,11 +864,11 @@
     "Q5"
    ],
    "rear": {
-    "car": "content/audi-tt-8s/rear_car.webp",
+    "car": "content/audi-tt-8j/rear_car.webp",
     "revealDim": 0.75,
     "layers": [
      {
-      "image": "content/audi-tt-8s/rear_l0.webp",
+      "image": "content/audi-tt-8j/rear_l0.webp",
       "start": 0.0,
       "duration": 0.75,
       "wipe": {
@@ -2120,7 +2076,7 @@
       "wipe": {
        "cx": 0.5,
        "from": 0.2222,
-       "to": 0.3486
+       "to": 0.3444
       }
      }
     ],
@@ -2613,10 +2569,10 @@
      {
       "image": "content/dodge-charger-ld/rear_l0.webp",
       "start": 0.0,
-      "duration": 0.75,
+      "duration": 0.45,
       "wipe": {
        "cx": 0.5,
-       "from": 0.125,
+       "from": 0.0,
        "to": 0.4042
       }
      }
@@ -2687,7 +2643,7 @@
       "wipe": {
        "cx": 0.5,
        "from": 0.2097,
-       "to": 0.3556
+       "to": 0.3569
       }
      }
     ],
@@ -4246,8 +4202,8 @@
       "duration": 0.75,
       "wipe": {
        "cx": 0.5,
-       "from": 0.3069,
-       "to": 0.3486
+       "from": 0.2958,
+       "to": 0.35
       }
      }
     ],
@@ -5124,8 +5080,8 @@
       "duration": 0.75,
       "wipe": {
        "cx": 0.5,
-       "from": 0.2222,
-       "to": 0.3917
+       "from": 0.2194,
+       "to": 0.3458
       }
      }
     ],

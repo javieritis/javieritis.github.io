@@ -60,4 +60,292 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://javieritis.github.io/ledquiz/pt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/"/>
   </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/light-bars/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/light-bars/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/barras-de-luz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/light-bars/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/barras-de-luz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/light-bars/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/barras-de-luz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/light-bars/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/round-lights/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/round-lights/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/luces-redondas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/round-lights/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/luces-redondas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/round-lights/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/luces-redondas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/round-lights/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/hooks-and-corners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/hooks-and-corners/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/ganchos-y-esquinas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/hooks-and-corners/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/ganchos-y-esquinas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/hooks-and-corners/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/ganchos-y-esquinas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/hooks-and-corners/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/lights-up-the-pillars/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/lights-up-the-pillars/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/luces-en-los-montantes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/lights-up-the-pillars/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/luces-en-los-montantes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/lights-up-the-pillars/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/luces-en-los-montantes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/lights-up-the-pillars/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/blocks-and-strips/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/blocks-and-strips/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/bloques-tiras-y-pixeles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/blocks-and-strips/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/bloques-tiras-y-pixeles/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/blocks-and-strips/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/bloques-tiras-y-pixeles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/blocks-and-strips/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/lookalikes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/lookalikes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/parecidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/lookalikes/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/parecidos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/lookalikes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/parecidos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/lookalikes/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/generations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/generations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/generaciones/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/generations/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/generaciones/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/generations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/generaciones/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/generations/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/audi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/audi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/audi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/audi/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/audi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/audi/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/audi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/audi/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/bmw/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/bmw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/bmw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/bmw/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/bmw/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/bmw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/bmw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/bmw/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/citroen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/citroen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/citroen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/citroen/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/citroen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/citroen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/citroen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/citroen/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/fiat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/fiat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/fiat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/fiat/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/fiat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/fiat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/fiat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/fiat/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/ford/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/ford/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/ford/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/ford/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/ford/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/ford/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/ford/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/ford/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/mazda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/mazda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/mazda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/mazda/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/mazda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/mazda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/mazda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/mazda/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/mercedes-benz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/mercedes-benz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/mercedes-benz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/mercedes-benz/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/mercedes-benz/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/mercedes-benz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/mercedes-benz/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/mercedes-benz/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/mini/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/mini/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/mini/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/mini/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/mini/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/mini/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/mini/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/mini/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/nissan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/nissan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/nissan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/nissan/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/nissan/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/nissan/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/nissan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/nissan/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/opel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/opel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/opel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/opel/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/opel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/opel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/opel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/opel/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/peugeot/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/peugeot/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/peugeot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/peugeot/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/peugeot/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/peugeot/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/peugeot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/peugeot/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/porsche/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/porsche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/porsche/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/porsche/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/porsche/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/porsche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/porsche/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/porsche/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/renault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/renault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/renault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/renault/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/renault/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/renault/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/renault/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/renault/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/skoda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/skoda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/skoda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/skoda/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/skoda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/skoda/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/skoda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/skoda/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/toyota/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/toyota/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/toyota/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/toyota/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/toyota/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/toyota/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/toyota/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/toyota/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/tail-lights/volkswagen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/volkswagen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/volkswagen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/volkswagen/"/>
+  </url>
+  <url>
+    <loc>https://javieritis.github.io/ledquiz/es/luces-traseras/volkswagen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://javieritis.github.io/ledquiz/tail-lights/volkswagen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://javieritis.github.io/ledquiz/es/luces-traseras/volkswagen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://javieritis.github.io/ledquiz/tail-lights/volkswagen/"/>
+  </url>
 </urlset>
