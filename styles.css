@@ -58,10 +58,12 @@ header h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 800; }
 .kitchencaos { --color: #ffb02e; --on-color: #2a1f3d; }
 .dunkz    { --color: #ff7a1f; --on-color: #230b02; }
 .manguerazo { --color: #ffab1f; --on-color: #1b2a52; }
-.kitchencaos .soon, .dunkz .soon, .manguerazo .soon { margin-top: 1.5rem; font-weight: 700; }
-.kitchencaos .art, .dunkz .art, .manguerazo .art { margin-top: 0; object-fit: cover; object-position: 84% 50%; }
+.under-the-ice { --color: #9be0c4; --on-color: #2f1230; }
+.kitchencaos .soon, .dunkz .soon, .manguerazo .soon, .under-the-ice .soon { margin-top: 1.5rem; font-weight: 700; }
+.kitchencaos .art, .dunkz .art, .manguerazo .art, .under-the-ice .art { margin-top: 0; object-fit: cover; object-position: 84% 50%; }
 .dunkz .art { object-position: 50% 45%; }
 .manguerazo .art { object-position: 45% 50%; }
+.under-the-ice .art { object-position: 50% 50%; }
 .ledquiz  { border: 1px solid #4a2a2c; }
 
 .wide { grid-column: 1 / -1; flex-direction: row; align-items: stretch; }
@@ -79,5 +81,5 @@ footer a { display: inline-block; padding: .6rem 0; }
   .wide { flex-direction: column; }
   .info, .wide .info { flex: none; padding: 1.5rem 1.5rem 1.25rem; }
   .wide .art { flex: none; height: 7.5rem; min-height: 0; }
-  .manguerazo .art { height: 11rem; }
+  .manguerazo .art, .under-the-ice .art { height: 11rem; }
 }
